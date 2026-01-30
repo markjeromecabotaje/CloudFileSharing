@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "fb3d47780a94ffa6ba0714373ccb772e33ae7f2b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCwV7krJaYrZnvU\nru0bOQ2oZurDGgugZhcCV9ZmYLaYQajJ4f17NYjwT2s7JArJkjkX2v858gwChGqF\n9Sc1pg8mXHpxWiBhzBV0nw/Oec8LdSEgwDxmiq0S2kKlZtiSS5hMMsiZSexBkYmN\nUQ71IKptV05GGvSsKl4sZHrGW1Yervf5vkPma2Bvr51Bq0hMYwxSotl/0k/vDois\n3+B1kF3RkA6KmqNT+m9gxK2cOQm4sqWOb2Itf0lTZl0REEYYJcROBMArRr7tGJbd\neip9qOQAp6/KynArj83DhwCNb+/cwxAd2a4m6GPIL1/s+PHowdSVGbEshri9gFH4\nl/palD/dAgMBAAECgf9lvWoxlDpknKKh+RdtHWQQq1Atc4yoF9gum379xWhgoxrY\nknCTJWmPoqjuj8NDImbOQwuXfI7XscFdVPowrOsQtuPt6JHGQUW5UAwbYSvGihpG\nF9Za7KeH7DHt1YIeGOWr3aDez+EyWavpKVsrEi2oTmn0O8xUu7aZsvi8eI+EI3lA\n2lBJskz7t7hbR1OJM3ab0iCP3OfVCmguKyd+WNMXAoUbH4/Zcx6f9av/iIrcD/vU\n3oBGcl7INlergxwA+o5Ub61Nb/Hklw6NKfT2WdJErRZvPUX0UOBRar9vFRmqZPXv\nXDpV0p+OM3xq9LkRF+4EXX4D1zWl0g0Pe16uzc8CgYEA32Da8OzgQeEiHcBb9Och\nlGtoqsKCdbrF23EScIIqXqtdpUYHjmMrWm5qWeGdWmqqRecbl4QegmNEESWU5fEd\nSSkP5L7/kP0K8wwe7msxLvjgYKNMG3NZJVmgA+h9hr7EsFOwlfuskqQ371z7Owlu\nZveevw1ChALJQMMyD8MbWFcCgYEAyhhoqvP6wo6FWI1FedkpjQgvuI/rCKnkFKv8\nWSM72PQ4SYWrZyTJPhGWTY/2FvcD9yZIS7YfAio6WJpx4Oed9M2dUQsEts/BHhzj\nzMClJXwVYa53YmxQ8zsd0Q08XGGZdDDn0MRdVyhuRK266fayPhsmLJEVXadsijjO\nuZoeGOsCgYEAhw5AUbpmPG6p+eL7ti6oltv6BIRl7FhomCzdQTjx9RsXG34jw2si\nIyLvGjjWsnwbRvhcLlerOppZ5SQbyorlcf5ppZv1WOwlWp3RdcVJj2TaBJO2yEIN\nfA+cN8CxZG6i7RksgwIPbPns98P4AdHJ9mdwi4Kw3K/yjj12XyFPvzECgYEAqrAi\n9wBJ8rjc9wWagGdiKLOZWpBzOkYDVVJNOBwCGCNsxuwW8G6pabsA71F/z7Whq8Sx\nmwCe//0aems3c3Use+6NyD0+JgkiWoScAftTgG1kwbPRMVe6pzRu4noDWSM1sGT9\n5d1z2IFVYLw6+hBaSwozG8EOAqO9kKCaOThp4zECgYEAoDkzR631gS/GeYWX/tcA\npBWQhESoWAGgcEU7kFf2VXsLVigmW5GsblibbhWzQHfRS96XtyTJdB4dAch6+fHd\nM5CZUbOjz8OkUxblJuBhevReSPzgtoQsBrDGi0YLmYAl47ROeuXoWBez0o+VB5tv\nNsOXJYvbW94eapXl3P7pn1A=\n-----END PRIVATE KEY-----\n",
+  "client_email": "cavite-city-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "101972952022767787719",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cavite-city-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "779e3a76f27184955c88549e1a2aff86af0092ba",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDBag3YQscMqxDN\nzYvr10o3LmCF1wBapmOGhgOTZSVqifPCTwUlTzPltY739qddgp0D5TmA+Ii2EmbI\nsnpJ/7+QuZZL4mGpaxOX099SWUUEmHXBTHY3iWujQEXgZs14jItR4oXyTP06hOwu\nRrh+9wKNDFSVuSMfIqRYM2ywXY35lqNI6HiDZJQ3ZMwkcrPmARBvTkkDJF7HQBN/\nz6Fvg6rtpViVNZSqnH+hnsnK8sQJ0U80C7AQYwX/Lr5gAHqsFvwAeUioUYPCJe6z\nJI+3i56ZvY1pVmF3AKFn36PCsWqcCwYVPYssSl9YllHDhxv6zulgMDlWZL0bZQN7\ndkY9hsSvAgMBAAECggEAYBrnAzj3OCO+R0zlxEvnLDEmtApnuiNoW702hKRjKaOf\nlEL4fxfyZSdIgYy1kADpLTjW0G9uWu4c1YfdvOxQD0UwWceEmI7EnxIfqwcBhO2O\nwXxRV3o4mldDAWSDn21Sgt8oiIPZ5hyLUNlCLpBlW5mvY/Ao8/0eJVd0H9R0yfnC\niXNcGoHhY9nPNrt1aRybA8GLRzn539eh7RKpowYGPTRVnWdlBPt9UtqzISO2OWvd\nfVqN50YookuPRLLY+vbLOQmivAK84tewmyiIuelST/EUoHFNlswutgQQRVCDzID8\nWX0PJ9hcvNRWRSEjvF3JZc0AAxvbT/2JbkXVtYcj/QKBgQDxmZhjwuZz3b4kAe92\n8QmEiTQ1lAdg6QUdWe72VGC7r6n+4f0+3ZeI2sEFG7rvrCtI/gS8rNEwQ+1g72N9\njZzrMyOERXx0ViRKVWoadnbDX+MslZ73vwl94JGo/k1zAVwcKZvnabu61rgQ/WUl\naFUiMrreK8E971OjWqmjFudP7QKBgQDM8ToUqp9jb9iLUZ3H3q0TP5AwJTgAm/OT\nHgYBC2SVFjDxQ7UHMkv2CgF2dy8PsrYU6viI9LNyWlnqWBzN9+QsHxsNfsWI8gyY\n4se1jWoeVQPGgVKPUIkoqREbaoqMt7Z/RSAah5LVAJWQAiuYJ1pszZoqD1lfe/6/\nrBSKgLX7iwKBgQCd1vr4MhzdFcFjROBtlIvjSsARQOSRK6trwZWc2QNZmyo0mvAY\nYizd/Ayeib9XVePxjAMMQNtp7PbonX0iSaJ7Bq3tfHgSiTSsW6E2KK7udXa1agqx\nUN2in1SKU5nFyN2kiIqSZUGAj0cx0lqCVedIsFvlSjC1heXekxzAr/XvAQKBgQCx\nUGyOAOmSYOyb7WtzyCc6ph4cabdAX62oNavAL5lAnEiQFaKErXGnWBTX6FphXJ/J\nDVsnM4AmiiGNbdrOIZHa0rbXQD2sNK/NfziGzelogOmZT76cnHNvKIfSjqV9Bl3x\nU19pVK8ndy/vvtD0/edwh5rAlTMgN+m68Cl9g8rv7QKBgBkAN61ydi49du+7MS7L\nBYQWpN6Rm2QwPxFd+WOzSydG5e8bJ1Wx2Spkd/fILlRxA1/tyqfOd+IR3Al3Mml0\n2YeJNOdue7MYEJUQjbERcnuTO8bCwF7HW+naqOv5BPz2OzholyE0YtGIcK6CJYkS\nyfNKNiRTCOsRyjMCDS3ARIaY\n-----END PRIVATE KEY-----\n",
+  "client_email": "pampanga-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "103033730680055285416",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pampanga-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

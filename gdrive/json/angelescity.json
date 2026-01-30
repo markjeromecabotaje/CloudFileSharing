@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "6da5eb92f51c763e756c532702880668dadc65b1",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC673LKfhhWd0Ue\nf7tUvNoG2dEoRfONNPSAt91oglHe6axLQ7FxITOMhIMbVj0uHtrWFM2Kk17hLxPn\nwnz930hQHO1VBgnV5DDTD4JkzyriXyn3TYanA+9PXPrm6mN35+V36uyyCJ+T9pxS\noSZwqclrbB/sSkWDwAEKHAfRQo+fg59XuJYhBGa6PdeuDPK6RaAETAEc0SJUc4iv\nFo8wtyXVaNPMDtTc79GuxaFj8lyJcCHORgHs/Dw711HeWJYYfjqursAAqMe5zni9\nHJm7eB9BZjGPWnnKSUnwnSvWZxqSpGL28aZ8w4Vgw3hSyUtUtSIl2WF4Q/S5CWtj\nQXQCyza/AgMBAAECggEARyQLTo6wWm+niVTZCQWZ/9NzKt18M7f8eOQASd6Wo7vQ\nCxCm/cPB528iqgum2t95LtHZ6yvshswwyhmVEdSgo4RuudXDdngSMLCNUioZSu8m\nfGwvm23+6/gZsDlxQ1eoV3u7OoHXoSrQEQ4tH+Etu0j52SXm0J4Ihz1lqDipie2Z\nmMB5kpn7+TncpYns8fvPdzEH4MpstPgsStSowLDQ1iWp3UkQzWJ8kwH6qgqp4Qmz\ns4IoXU8qr6S2EPRPmTLEU/pPngoAVFt50AxSKCNCEiPzssHA89xNGESIJXcAuqOk\nx1O4FjL18WgSFeM8vC7ncAhFfeVAdv/rMsSQMFtECQKBgQDqM/Tn0hQQjPz3jD2M\nlYNxVdDqFLkFYyyNhYB/MqThdRGQQz0P42i7VyLVamZ6T8bR7fNEEWCgupmTRv6G\nqjGQPH021iD/E0EE9BBh1cZOswW6oHTU9wLx7MYb++ieBgQ/bWv/Jv8IV4FPEg14\n5V4LOqKiPJU0Az6IQoe3jr1zlQKBgQDMVU8d9jgrhtn8/a852Bj41d6sOVQc01Z3\nldfsCIZW/FoYu7CLEdH0dx7yKFEu9BBgtRodfr3w+hvNvqENX27hnm+eNEZq3Nov\nlZ9iepKpHe6YTh+2J78qGOf2fZnw+uaJbjGQnGKJFSTvEL7ATdIpVV6Tu0zj1OuD\n4QnZTpBsAwKBgQC+YxZIDcM54SMTqfGvAywjSfvXDpmKA6EIOurGfEkE7sIkYESX\nUeqlwKQUkbZU391kcuc7AlVm08pcq23l0x0Pf9zaYx/Xu7Mzb6SRo9LdzzJtEFtp\ndJP0TuKNhS8IpyN03GLavLy970SzHp3NFchpoHTtJgq0iZ6f7lWdpm/kMQKBgBFW\nl80KDIAdBDhEam71GEFdHHTutGVxxV+GVnkPzB5rcVWx72wNigw9Y2HW6/SY/x7F\nnz6rd4CQKHXP3CifVXBNmlkJRIRi0xzAjHK1xeYVxR4lWumA++adkGlJBRv+njtB\nH3GO44mQQr8KY7U7pT6eoNTWStL2STm6ibRnxzdzAoGBAK/XCEtGMNtSa8kuD6zB\n8Yf+huXZicFMrMWFgjL2NQTLHrUYJXPMlIy7Z/07G8lG77obtXxz0Jgmz78KbEEL\n2o3JjkD4EDLip/TFpT34yauLtcqMS2Dz491jLPcEqyQmHE+VHEVYT1IbejavhVuX\noqlitml9PrXHxauG/W0s3KXP\n-----END PRIVATE KEY-----\n",
+  "client_email": "angeles-city-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "100234230587408693230",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/angeles-city-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

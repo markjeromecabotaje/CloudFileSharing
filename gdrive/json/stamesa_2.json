@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-line",
+  "private_key_id": "6812c62e66f567062a49b6ad47502793a34ce6a4",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQC0ASr4Rv4lXFQZ\nIwSh9vyxU1AKFiJPp5Ir8zd+Hwb8oGHH+P2gQAygyTc4uO3BehbidpVwsP5F4TPZ\nYBsOHIeBt7lRbmOB76LdbDu6Xb/xVwTDX6xllpS3Dmb8LvYjx4usH+wRh767La6J\ni+HI+KrSTsDpITXmSnxLaR0EBkSMitJsYcomAnzchp4iyNKrpPfVWwTiAGizyRL3\n88VGjPLWhprJKynUmUBGSG3XqpuuHKpv6xjQXMNwQoFhzErvZoEIAdcbEjDj+0P5\nGBLyentW2X52/M4EIQeDv1rQcqP56rPnnTzuwvVg5b+Xw6oyW1RzZWqRUcJIDzvf\nUzI9H7UlAgMBAAECggEAAP+5qQQB16oRiGiDCScs/KdE9RR7wRham9ZUjrOXxGqi\nb2R3wr4nXKzz2r/spEuWoIjTxMHpzf6HFfBf2LqeMOTYs9kfyNsB88nJHZ/YgjRx\nHYUBCnHW2AxxYnoqWejecTMs7ddrl6GbPX6O7YQPifShUSgbuCkItyj5emLvEtdc\nUIxyBQQG4pflXbah8tCX3Kr4mKdxi4d3Jlh/F2+yD1j2xMdoZMbVEU8+czOqs2rs\nnD5ewbNcSs3j8hoUelfxYE2mvzd+cuBWFSFON/fqc/8G2z/+S6wLSnn9eHvyCV7G\n0OUHDggk8mnFvQ7cxFASPbiXQWBUM7ye5Oa+D6pzSQKBgQDxlI9uLg9mDDwDWz5i\naqB0JMs0nKSXPsIqgrAoEcyj2elwkWqreim606mGja+ReS8znDn11vHcjBHu3OuC\nfcI1gbgr0eSrXDIC7HC0itvcYq2FNQuxsqyjQ7LTlTPs2hnclXMrXIrE3xWWbXCw\nvGLPyYlaUjJ5dp6QYBmxQYnH+QKBgQC+v7TdguBAbzEUAXm+ey0jIcpD7uirrnb0\nUo2qCmnjsRrsLtRBxG0+14HNf5bh8o6JdaORKT0TeOTxjJ9N7G2bzzzxtXIwyKLw\n1HXt7Bwp5YqJAf5pzizWEeckX3TcZ1VLiZGYYevzMHUdnKKFCifCEUX+3jg8oTsz\nGN6Ify9ZjQKBgCMEwfXav2ivhVOHOnfRtQig/MPXoRQ7iLHY1+g3DE8EG46xxaCt\nyLbIT96tUzHnOyxkDRLR4aVyuHbDl3AHAsv2zdesSVV9u9Ioq/2/0zcTJswUcGmF\n2Pihq554FlrTEsSi9Vrnw0XegKaZnqg/5qLwN/TbzW1GAJ41EARd17chAoGAFk22\nKTx3WjFmLK+re5FNitEVpHHX9NMWh6TreZl0HjKEMl+bZAFCwNlUDSJBEzRYZExE\nDuIiiRdWtcO6kNL3UgOeXajYrEmZe81r6KD1/hQf6bs480gvR+yZ+U/MC0Vt3MI+\nKvIwM6RT3V2GR0YTtgZtB8sWCkjT8jqTMqSkdbUCgYB2WkzbY7KKqFHZbkTCPm3x\noGu/e/MkDO1XFDVslgp+kLCBKHp+2lVQgrkf7VyYG2VZGv4TVfqk/0eGVJBjn+/x\nBRxUflcUuMtnwhD7MAW+MiZbp6ny8tdcwAI7Ka9Fdng1KFotnsAvBZpuGYBgA+d5\nJHj0RNFGcVx7wbwCQUYA/w==\n-----END PRIVATE KEY-----\n",
+  "client_email": "stamesa-2@cfsv2-multi-line.iam.gserviceaccount.com",
+  "client_id": "100846183766031743653",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/stamesa-2%40cfsv2-multi-line.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

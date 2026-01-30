@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-2",
+  "private_key_id": "77683fb1404e87b8e1170da57ba44e2d59ec3801",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCayxF5gTm6R1KD\nh9z0tvbEenxXgtnmXadBMlzbxq3ALbSDBG1EDP7kQcYRozuVmyhdceEz4DTw3SGR\nZFjkajZL5WOcLcFG2oml6mRprlrsKphq13j5/fLtLK2P++n0/WGizMpMt5150x/1\nGs9saj/VCX+Lb2KgBgV4tAZBn4nyuvSHWYxX1VAkVXs5szZZqRVX3YdvZjQOTPJ0\nI5/mt5aqqkMg+c/wPHgBP7R8AtVnvHLUaD/WTvnoEQ+W8XvZ2ubw3rjsJqk2ngXi\nroGQ0Jr51Vpu/cHfLYLfcqBeVJH1x4sqAmfz7MmdwR23n+qm5WLqvcQZ2kC7bjqy\nVOzb+L8/AgMBAAECggEAAyXLR5F5YInVHLxH3lfUvi+yEYmX0WlROX246zJugtnV\nLmi/31F1R9nZmXkcgO9uepCZIGVe1c1zBdkHFPs9S3bMAfrGNPiOgv9Tafi6v0UI\nDD+3YgY1qrvH32qjT/s2uqeFXlOGQUX0Hs1EeYQVy9ZXbGFasbc78gnLHTI8tYlk\nSHN/91axlPQ1Ndhmdcjs8qiwwNglS8I2eyGh66WQDwTePjiqlvxaXKsqpJ0b4Fa0\nBRWnlYR3184Bk61umjH0lJMlZf0fy4EkapgE4l9Yj/ILMpa/h5oMucUaDXhOveCZ\nLO6ajpAavpMl+xRR8ANKCDZgZLa7fYOOpIywjGcVPQKBgQDIyZ+R2I3lTd/Y8Bq/\ngBC/+EZ2vMlbb6GSmnUQy7EmviZiYrGs/fOtE4QvhVOpD8tZQZttYplXEJZpkGe4\nuuIlZic5Jy4wFmG0VeyE+D5VI+R02zdPxeCioB+bPOQxIOdRtBKi/xNZeuRMW/kX\nk8Q7ShcFFbY9iNke6YS4SyVTYwKBgQDFW6/1tzWRS2gCS6wXK5EVyw1VSPF0COhd\nYgtKpm4rtWW0I6ktR8S+s3dGbCtKS6W/xK0t9+2b1VbitUtfdCKznn6kuOT7P0Qv\nOahhnVB98/lH+Kgq57GQJFzbLIWDh76AUECJzdAAaY4EU4K3kjlbAM79jUD2/hcf\njijma4TBdQKBgQCeh5KVdIWUJog2oFx+Fn8jEsOPvD6/EsRfG9SSDkEwdbGYvJPM\nIjXi0SXs3zfOo8nKDyLImrC3LUGU148NK4CiRqVxWp39Ga7K04yK7/VHA6+9E9f4\nBCP4QrSxvMHuiCwbNjIAv6RnYcAfCf8BvomQxk6mlR3uN741yeogGDTAQQKBgGQs\nms7c1JrQLJXltQ75tSXbsAPXB3+/ObqUlmiou4kCBQJ/i1KJeCrXyzX6l6qZZSNG\ngCSyEHAlxHlETmK//xEu5NdVZhzFSyWxXW9Wu1GDMce/RhSpD+67FkrFeWt+zkow\n8eFAj1B2Q3icrt/gn646ZdY7CXuVE0WYEdiLQJI1AoGBAJ3xPcY8lTsGpFaMgi3U\ntr+3DEkRqjapwHdg6KjKtiO5zH5rNX2hRzhh+8BHILV3WG2FuUDMeVfGtDnb6JaR\n/zYOuOjTy6cSEDIJDLhCbFVlXFp0wyGxUzVEjrQOgpvX+M7fexnBxnTKsav2MQca\nXkIMYVkYZ0g8n4AmqUS0LAFl\n-----END PRIVATE KEY-----\n",
+  "client_email": "monumento-3@cfsv2-multi-2.iam.gserviceaccount.com",
+  "client_id": "118263625609589475290",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/monumento-3%40cfsv2-multi-2.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

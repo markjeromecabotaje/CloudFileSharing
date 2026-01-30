@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "54f50d4dfdee036997f1523499d797edfe34d860",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCu5WdgNEreGcrQ\nazDVyXzIZFoaJ6dGTiUFDqPgEWjdh71GDvYvRZj6rca8dYHmkr+/4MafIYiZgXx6\nmaxRiA/u5PKKta27B+Q6YsCdY59yVdGn120zaV4oROGaMSm3Q4rsniNg/0BTXPAJ\npR9cqWI8bDk5+3EjV5KsugOMAeTGofWPUPj05jze5Oo981YccxgAVY+T5KBFf1TX\netA2i3C1xsa/Dl/X7sxaPBGmjXEE3WrAJQuBc0HyP3RpXIyPbgt8xETQgvkbZ00y\nL5Oim0SjDMKzTJ4yzMoQQc9uRFenW9q+xomlLK51X0sOZm3XcWC8k0I9D79zcgzL\ngN7A8TB7AgMBAAECggEAKFU0AU4d49lL2cOWd/7mvWnTE4wIeeCkjeWB6jbpmYjn\nn8PshxtEO68ekTCCG/PEr5G9DE6V61yeocFVqVm43u1Cd7WNEoAv5D0I0WL7jsj2\nt/+oqb4HXj8ATeg/iAlV/No9K23B3lek7Xx8XoibZHbKvbHcNfvIkfe1wLBhG2M1\nijl04iAzwd3HN15THWH9340BEZ3nKVAdOk0cP729x3aBbmGaFuEUkMqbgfjTFcC1\n3d30LI9EpPpWvCvFAiVGG6VJOBAYXPQvHvyRlSy1JuNafnBnWkMBf1n21p0DGNdo\nhjhEq9+SJJETeMeUf3zWIE6oM/eI2tOuhhJJxQwjFQKBgQDcdVdpSnnpYXvMnige\nirrWtaQUxa1jFEbuu+LUyNpn/xoRbnHi5qigNJRt9fhBjB/dXncYuN2YcnNpgw4l\n3jHVhw31AOws80sZn//jZzf3qg/j/IQnrBiw2K5znMY85xRpTef6pJnvUjiWnQB4\nLZIghwni4AL+jWeSDyb2OOPRJQKBgQDLF6MsS2wQyPBTbUYoL4AD0BGwOBLKiCtf\nWctqQEm+I2xnLfRdkHE7JfccGq4M2Rk62PAihkNNvTu26PCrPm4DnrWYG2It5kLN\nkq7JBpxv6kSj8OAYgZlUzyRXLQW15tkS+y8nYOpRgk7XCKh/cK6Z/TyZPX9ydXEP\nv3ZtToFZHwKBgQCyrPfXgmEkYbnwsQ5bEp0zf6womb5ZWwnSW70QMGmzd/IsxpLP\nD5sDnRnftUcr+OGqjPGBu/L9p2Ua0vkYf+lr4jXRqJnCJL1tW1wNdo7Jz69pXDPP\n449vZW6ejSWuHqtQXa/yWI3ahY0PpNfIj0arzkaY9m322axjmJw/WwRpcQKBgQCG\n0ttVRYCpJ+w7RhjEBrySS2fit2bqIzm/5AmhMKqD2lpVqPFHx+MTpCGG+8M97kXM\nhkXsdXtquUxSIhPbaud36b2eC9fCptEETfNQqt3hggEtYHQ0cJzM63KxmMbouiaz\nbiMgnjsP/1S9dhb9+10+BxpalLPt1T9IeA9zgyFlewKBgQCUIlcuVYDEV+YuIoZz\nS+zH2/TzF5jp/e1LyPLD3BqdU5fbPyhHnca2A182aK0OltFNf1TOqTpwbGS7heKo\nXmBDiUeXdARvj1E5yLhoiUMv/vLMxW2U4lNac91EWEE4lf/y4U31i7ufuYKgSySG\nCoYFFfsMXSs8/e5BUTQg/XAVJw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "malabon-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "107574043489262126547",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/malabon-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

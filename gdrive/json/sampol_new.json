@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv3-storage",
+  "private_key_id": "23ef27ea91b5421b8c4a80cc279c80e0b539f79b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCccJ9AUH4MhpNF\nJaqF6/R+aPMwiBP3S269UOjR4Wn5J5wA5iPGLv5yAdNM2g1Nqif8FAyZKMhjKpTx\nDeBowezZ/q5uO3cY7noWBQjpcm4zmel7BK+xW4yhp5C2E80WfPwKjIfU15IZd5mW\nDR9kezkcYwIpPLYkUAwWxwBn4mygxLi7LqDEP9wEZcn7DNbIGwJ6VcTx6hyFHy6X\nxG5SxczMgsYN9tQxL+SFvxYjBZrh7se4vQGpExcW7Br+WyEj5tiiBGg3b/EGVuTJ\nSAjCqPnhjQrfxnKVLUmoX7A1/qzId9Dq8aCRhINiBuYBIkuaoMy151gUnvYv2XJO\ngYFcMKHzAgMBAAECggEAApBN683l4uqpqy5s1vkA7rllktwIB7tyuyOCTT42cGDX\ny6P53huTC+c/wTipkyZAtX7WngPvFMDz4+doUA8thH0J+sB6uSvfUFEQzlKTv8C7\n9Mok3vEzIssOMg2tBLtTnhCjgTdvK3+sQqtAYnMqgm6U8HwQOBQfvpfQR+OMCC5q\nilksL5BNdc7/QYA7R7uFtQJV1RmokeYWFPm/Z9/3SnzNxsdiunrO7VuGi0OGk/ji\neWevANAP+CJcXqUVVH4JCqZ4ZOfuyNduBJ+QSni6fpLkgCHqQ4PgB6AniuEJNh0X\nwF6QNgBp9cPDRx/7HpakuNcQgM3weYfHVsAgedavoQKBgQDbYnLRVwA7r3vIfcv2\nfSwacIYQrHnfcDZ5kC4piNgBft3s233kRLVRB9voI1mBj13zKc+qA2X+JFSuVOyC\n/N+KwmSpEZqmuesYH9F8A5KvxYwFSbyFAq3duN1A5rKMAmSPVGxmX962IFEaSz5k\nVjotfX2TAcMrXD7xtOhr8yxryQKBgQC2jMPJh9QeovzSLM864OjXs/2+5Mj81GUi\n5kHMRJio3wWPZ5ach4Yoqpdnfna+Y2ENOCBBH3aQjuC4OJRI65bopRp9/EfHA+h+\n8YxC2JZMLr4GS5ItHLbUdPKps0VurqSwUNgJ6QlyKPyUMvfeEuDTyG8rmapijPz6\nCcFQDimF2wKBgQDEHbv6e8XPlU4Yqqwci0VT1WdjnGvOXGe2QDekFZrTq3AEfyqJ\nVwqnh1kEqiUndtxLtgLYPvV8PUoeFfjgF+JWDvUhVoVjqiwJgtgn/qGw0+4aBBKs\n7Po0jT/s9s6B7tmqb5P/6JAVS8p0sPLzi0myxM3vDtJD/tCeDlT/u4DoUQKBgQCE\nhTu8mXZLp1aR3SWzQILH1Epowf2GTUn+Q9mQSFvqe7y1liWoDFpAO1ceMphRLiPO\nTOhdXlHcL1zDX4+GQECVMwZAX1xcBWJKhV+lR0YUl/oq58F+LlIreZqPxyyoZO/5\nbzbmOt44mbiCfV2jQWElXWQW6r7ePCuJ+Hr1etJ58QKBgQCri6kJpmrMSiIlgCHp\nWKOuTjJbe05PRNsFoz/8qC9uDskgeAa138usXReOGnORvUydO0EmsdGjvnvO58kj\nlLNP3BzoD4xzwjxuWYgj3NPibJmS/ZgzkFg/6R24B6HFC+4TcmtmSTcPL3909fA2\n1l9OodFzwGGXYnBbgF0Mi+ze7w==\n-----END PRIVATE KEY-----\n",
+  "client_email": "sampol-new@cfsv3-storage.iam.gserviceaccount.com",
+  "client_id": "100328006230151313081",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sampol-new%40cfsv3-storage.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

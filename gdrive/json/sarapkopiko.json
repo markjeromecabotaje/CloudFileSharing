@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "focused-elysium-398205",
+  "private_key_id": "af742b75b1f4f7bdcdee74c33b1379d498bd1fc7",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCneXeaZ6xolhw1\nTgQnyhUmGQjsqaO3zEB4WtExFbJNoPQ/hT/rB6+1bJrdk+VIF+7i1aIVNZAaKcOY\n/K2Mt3AClssyEFFJpCnzrgnf3tOMt300Wr2UoP4y6YhWvGpCebvcCCPZYgCjG7OU\nAI6WWKFHfFEwJlXXQCuocrxaNSswO/kcvYeocPEFRh/hAM9qXg/OaczLBvgmAaPq\nlEPa88mdVJM79Vw1KqPaJ+tF2JVlkUO4oYNb00cnL9ttS2sM4t6aFstcpXEPQGHd\nmLdcJtdspk8FWn7YonsphL9toidPH3wAixMLtooaMKj3ZosdOGPRFYlD14ytr3q/\nG72NeFwpAgMBAAECggEAC/e45YqHjkC92sxMrTg6ayrKUbkspx98Mu2QeeC6SWRZ\nV+myf93gf0c3yOI+9fgp3MFV8AyQE+KMpPPXhhD8ut6iPh1e5bOKwOxcrcgLV4is\nNI/QcNzRVXuNP99+e2oeE9LsFuZzM7Sw0EB68AD843IdjiKLK1LdW8/5KDwY7j0Z\nT6mIiydb5QVtZleXQW1Vm5P49y5Lr/Q4oyd8aapnsOu21EaZkcBiuMeeM/yLLrbf\nlfNgJ5fRzL4uDmZ2hv1AmK2YGYpmWaDBu8Kmf28njtaJftjDgWBHk55DJWxjskSY\njOmv74HI5HYivymuAQdkUMXw8G1CzD/g9jGxXWtUxQKBgQDRJH8XFzfrbpezcZWr\nFlUlrPk996X6lkjOUSqkJvI5f5CDlZ1bD2MBefff3tfVPMp8hyPRsoOoIM7JMl5f\nSglrMOfmCJQM/QZf5rbCzwFB434gz4AxkeHhHKErfUJFbBet/4O9xFv/EvXGNVTV\nBj6Ihfak8tTqBAjhAHsvTyfONQKBgQDM/xJURN0vfoezAQN+51it85m3eQw+LEgS\n0JoJr6udBreLF8JtjV5T4mrH39Jfo0lg8TyjrtxXzzY2eyBg3DYdCJxbUxWCoFEj\nPU73YCMjbWkMEOnuC8Tot0EzcuTX43qpT6JyhsOm0xSARD09vOyw/S9HdG9AgFDk\nKggD/q0kpQKBgQCNl0jXiCeao5/eo6pxTshMnoOLOWtMcIxP6dGVmqxo0v0yqIsE\nyDD+IeX30XWL7wEjN5a/dD0ACV4WBpyvpH8l69FEAlDBTlgPezIGR4ERa4PLkM+4\nP4yODATtXXsNZvXNHezB//tMgDiWfSq2oeiaIx/tYl1VJXAhbGL5j3xidQKBgQCY\nhAGoDqAdcN8XD98A8LBqoz2vYnD4ZMuuq+Ke6EMfDdtKsf+msDII6QCW+nAzVXIH\nnROHmFY5QmJMQGkDh3L/QOPLklIDoLEdLcTtiWo7NnCcWI0i3UC//2+UDpwx/v3I\nsAXlfVxdZtfu4lZJ86CJwaUGXZtT+uO0DY1vI3DAPQKBgCWeix88jOM4kHZ91kS3\nC9rO4wCfSSUzwSmwpa1+8k9Olfhs9Y+/L7HajQUnJn943MhZZDAJVXJJc6nA/Slq\nf/OAaz6x5Is2EBKh+y6kZuc0lHzeMa4EhuBMl7Hvfd3AHLlQEv88XKzTsg/gHc9o\n7KbzaXnPmLVbx1XICCOi1XqA\n-----END PRIVATE KEY-----\n",
+  "client_email": "sarapkopiko@focused-elysium-398205.iam.gserviceaccount.com",
+  "client_id": "104679202454038498888",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sarapkopiko%40focused-elysium-398205.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

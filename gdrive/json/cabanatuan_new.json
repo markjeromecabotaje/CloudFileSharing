@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv3-storage",
+  "private_key_id": "e03d0d7621c0bf922f8a41a86af8709ac6d05d73",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC3ix2kRheTNb1v\nnH3dyAY1SIxyj+k6YWYqjOtabvxEb623ymBUU7OoE+MJC9oC9c9GI+hrJriShryQ\nbHmLSUfwAElaP3Y68vABRjBLC0IJTGMeI46X6gnTvqx/HPTUCVAxhPAOBAzSkMSy\nx4M9r57CWexZzfZu4lFjRIkkkHSRL1COqiSrkNPZF4fsYG3wAsqTFWlGxdr2ccYe\nKwAg7k8VWXWSYVyrRfkaqtiNZUPBq1pDUsLYt+WuAr8hK5QSF7Rb/12kKnPK8Vh/\nyZIuNAaTTmh/AU02w4uYzHYDOgZWZUlIAa4u0Ka2Bu/btVUaSSROX6u4uVnbcSJB\nOE2U9MVNAgMBAAECggEAFb/B3kPsqjsoJ0VwyBWE4CPTJLDMjxLt43qPBEh6KHU1\nWBMpPATZGUBrWu3mbQsJ/y06bsFdW1uPlOuNsYVtpVEGCtAnUeU/WbSip1nTqZIS\n0rDy8NRroAWMSi8OYeEipA41JewGmvL1o/ED/7duRWhuGywj7frFGya1ZjmfM87R\n0hOze3UbyzkUyLbVQCzQUPF9BtowwOIDIHTpRX5Op695I76q58SGHnhW9pHrajCz\nmuZSqncRvlMX9gELg8wdjIT1SmuI99kPg2JNskjVXEhCsv/94WAwFuYXDIbts1Yg\nRWQiQCQ1mEez4JdiUHVYEBe9mERke+U5l8Y/bA9w7wKBgQDpLvgRSYF4oa4OiZL5\nGndzjIKm2NakogwnWuF5cC2dUypaAc/EygR2KI7biZh+BZx0B6rRkMy7CE6QwiMe\nVmzwkFR1jDI+khLULrJdk00aJ3rO7cXe6Fkmgx6GfDPh30i6n04lVZHNgIcQmy32\nGxvC3jwuWqJ47MORszAcOPANLwKBgQDJgLWRa02774DQJp2i7gj8acQBKrpxYkcE\nderVGFp0TRrbQ9UwOVAhMxFrd30V8hKnMf6C/imxs9h88gMshIjQ59o033fL+Xtz\nbffstKnDah6QDGCUrozOTkpuy6yV9GlRaNzGRQf1qHXXDlvLaZ8JlUkbhDVNbq3p\nQ26iwnNOQwKBgD9SjvD62hrtJPwzpeLZqhiJzq0Kc3dvvgct6c71hJ2ViQm6NjbF\neWKw7uJ1QiDu2yazMlMIlGAyCEvNPIYviBPnzdfCA570QgK2z58Tsjto/zOUZEh9\nJkCMGM0Ci4BKB1EOk8UVsKtyvLrouRl9ERPhD8yyti5KdW1qkKUJXT7nAoGBAMc6\nP8sIufHQCp9DHubBzRasCARTV8XVMnxBji6lBoIo3h3ewoEMmaJJmLaVjJJPJowy\nzP59B4JQXAKlUegJHjDWnBNcw1hkUd+94bwioBq66H7qDe/TaRptpABJ1ljpL9wy\n/t310Lndlq1L4AyNYJYcCQ1wuTbW8JJKfq/j7Bd7AoGBANHpzKslsYzj+Hckwau6\ndRJhitygUjTGmZIlBWIMPic5fMoqydmHnT2WMMZwNWPPKb7VHB3Okf5g/nLTaPXq\nfP//sVK21uOpvsQWWu3pKQW2SL8ravRgPGrS1F3+ZDkp9T4fyz2mf4XCYwWpNceH\nlfFoD8DsiRCozLR4VLyCCeMm\n-----END PRIVATE KEY-----\n",
+  "client_email": "cabanatuan-new@cfsv3-storage.iam.gserviceaccount.com",
+  "client_id": "106892284136236479401",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cabanatuan-new%40cfsv3-storage.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

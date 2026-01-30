@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv3-storage",
+  "private_key_id": "0dc2d8f035f5e384d0ced990b9dbff352b71a62b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCkYvTqGVAPtisi\nzbB/o50U7c4qSxTz3Rw1oM7sgCJslYSXx+f4zVshxw5yjMJ/cdub5dBGLi2nU37S\nxJP5ibydQQrFxy1/sfNfvBkniDrG4XyQmdaoITkSZLamzIkSevC08TdqGcDcj/8n\ntyOwOUCmsqWWEtffpcNaEskMqhgOgWjGHqBnYocFyHi65A3JH6ZwwgERlV4K/U8F\nLpxrSFSBy6O9DcRumGXqLWbk5DBt2kP0W4OeR4tvD3rnpkdibRFwcu/rqhCHI+Ub\nPTvksnxxu/O6k5kUSVhEjyBYy/R9cj4vsRbUSf7diBs2E8v9srmxHhbKiz6SozWH\nnNjQJK+DAgMBAAECggEAMU/cD1OLkEMB2p1gSlG+39XcaBSA0wyrlyzHlet0KCWM\nEmnt3NVhdpb7bwJpoAh8K957JWpZ2J1z6G7+wrb+RSALRrwSmoE7tCa9Vv4HP7zJ\nfKkhWusobyuWHSAzKD+H8IeBq4rRL3jkvjmyc30hN0BU6tl5N4ZGvUDwXaOytrrA\nqN2ZY3PP0NlOI7VYaPQMz86b55Fn0nr3V85CKhpp/nCXpF/oxbFlsuu9YJHOJwOt\nUdy5gGE7ll5ql1+1txr2MHdvyeOTftqZ2oYf32dn6MG922YXzJfDOQ/T/qv5eBPy\nKZ6ZS/NVR/HHZA1TqwD8Bnvip+8SkBHXQ/Yq7LCBVQKBgQDgq6o4xnLtN+V8lYPd\nUmlimEUSQY3BvxZhGYWr9Cj+ouBx/ojOQJ2kwtwquOKVmoghnMmzXXCE1AjZu+dX\nLzT/h0v/ll5jrtaUBIGbiIq5hu6XUe2HczOErZSjNkc7kqTbxtwdM/rDMQ44FEpN\naKH4kVPkqYRF4HsP4vFHI3N8BQKBgQC7T0LE8QKfO3FvmJ4wyQ4gHbFeU/56LLRw\np6IdyFnINAIDhi4rjeAlZZ7T0zV+TBsUoTTpd+stY61YyuL2Le+5XuSDBlwfgiSJ\nX5pEI9U2eeHyYLgZ8PCjkxWWEkY3Y8S3ILbiEBRb58Nbl2PCdcdiHkl30SSGNRQE\nhMSVz5Jb5wKBgCgCiirYNGlIVgbsvXHxljDnuw04PV1ugTbDi8mGjrJiISRL1uMc\nILbRuNGm4TsRLQMHX+ggUMRm2jikPNuK3Z5P4tneVmrcHPx5HPesxj+p5t1tyqYf\nfuI240x5gw/52oAFFvfgZNzT5JtaCa1lX8rbXpxPD+49vsyidqNbjdpdAoGBAJYD\nvO4OOJNfAFLoYImh/PYr0cpCayVeeIVhPK2tsHpvbM11wbSQRFyvLq1oEwe73FSB\nZ+c0a95GXqcmlu+jisNkBJALn+x8RtbfAqZgLHsc0qFUZR4hohjfzAINUL874Gjq\ngo47YpLY49WPQg6UVcN3jk+v6RizmfykeO2i+Q0xAoGBANBx7MJd3JKx8EUmUSua\n5R3vI9J98GQ9/RRoxrLPZJPiDeEv4iQGdUBBTLvNAK582uwg1Qos4JL7RTwXervt\nfr5XDSRS/zaQR+ocTPwYO+zkwgYjYszxTPsLRx5WTBmgU4a7s44F0fjrhMpRbL9b\ncXI2Mk4/5uIvfuJ5yI4180p9\n-----END PRIVATE KEY-----\n",
+  "client_email": "launion-new@cfsv3-storage.iam.gserviceaccount.com",
+  "client_id": "103344160387211676468",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/launion-new%40cfsv3-storage.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

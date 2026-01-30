@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gothic-space-467703-v8",
+  "private_key_id": "4111ec60bda21467d36fbcde43c667b6722b74ef",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQC7oWDXsYeCPgEa\ni93WFYQINU6QhLzSts++gKL09fGFa2YchileqWIvWEaWW6S14OWL968NfGf9DHTg\nr3rfrvPKAGDQDIhjKuowjwSlQtIJ7e/IEJVN/K2nTZvL40ytzZFvya3FKvDZBtL/\nLJhAxac6rfje5PMy8No9jejjvttzbzozkuFfZZMbi8FYJwSizxSolEpf+mYKVrN+\nfEGPqSaezYvPblw5ArABTMDjcFueALRA7ZMwOBc5qQ6vR8X+L3g8QAt4saAK0K1o\npORLt14Bk7tWiWaBaQoN3HwBc2vIstvv5rO9YQ1eOqRNaZK3K82Q4d6kaX/bfCQ1\nhJi1AtG3AgMBAAECggEAAhM3dws2euEpvu+kzUWZ86xdTVOBDG5M/ycabnhkAYoe\ntfsfz2NABa7KhzYyC/VNrGQeoMBMKemiWs/VMRo1vZpM2kKktcHMy8H3hL/2j/yt\npATQeHcsvtZWqOKekzhFOghfdBkBJPE0nAVixn97J7OEzXnaK4VCpQnv/yUCKjR1\nTHq+18Pa/3yVKcZ2mKW9Lh0Lu1DoLTbAEotRuxp4+FBtjwlFSyOoccD2bnGWxzwz\nAkKRdRGZAj8PKdafjFcnse+sNnHe9AUlv87OTRDPP5eTbQsIAjcrU9GspZ7pv2tV\n8jA0VlRd+883Q+IiqSfzIBj6inDEfCRlaI8Eo3ElCQKBgQDwMs9wbdyXmDm8hWGL\nd2Qqo+kZmN52NkYBmd33rwZ0CuGQORMw1q1bYCs8PrbtRe07AqONNakIKERzpHpY\nbyd/EoNQcNI5/5ut21LD30iYFCmc+qdKSR0mRKg4drZPvzhJhVyH7pYAGb5s5b7o\nKHkUGBe0o7ihzAx3gs/GEUknSwKBgQDH+URkOEzptG2MJ6m/N/8Vwkb4wNV1DVP+\nAi0crBAseyy8f7PjYEImrR0kT5YIRFmTRcGWYtMw0C4ofIu/4tO5Dls4lbHuJacV\nOM8Kapdl+hL9HHrwPrWBTPm9Or595uFzlXpPB7Mvnq5Mt1Abu675rw5CxOGuXUz7\n4sy1JvCfxQKBgQDgHbiZ4ZgKxllQwm8Sb1LBynBrlswzJk7JnaSTPvbZfXGbXPXA\nAv57nM6ahrWtzCoefkbWMfRGjTPZZuVU8Fm84iwt+SbeQNYkMNkXs5WLeHyfYOyI\njpGpLDR9gp526Cd/yfRdTMseyuZ3uyIWgfT/P7+Wp5BVPwt+00pEN8q24wKBgQCk\nmMixUSIFjwxIO3FdwkKE72cpYtePxAupXLMzEXEym6Qj91ziv51TZlRBSfytC01L\nijQgi3FXkVMc4f7JT3ODs4xkE9rjsTxInHzWDwxU1LSCf8m1K3iMWAaLuemHid1y\nHMwSdr0Hai3/WTdnzGDmhS9Qx+sWcRdnkLN8O/P9HQKBgQCHRdGDIz265/Fch6MY\n+5rsbTDRXyci7/u5oqugkhWpRJDiUm27nDEtF5ADGhwGLQzF0Lq4+ZQac2fuwiVo\nVQhFmCMR6ZdH9O1lDBjpeWKwikdTmpc8+RdckGLAyQgtOcNZbWz4ZkGhMKVe7KN3\nqD+UvG0Zqtrl7acZAV+ZodkYPg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "novaliches-new@gothic-space-467703-v8.iam.gserviceaccount.com",
+  "client_id": "107813760866987551162",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/novaliches-new%40gothic-space-467703-v8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

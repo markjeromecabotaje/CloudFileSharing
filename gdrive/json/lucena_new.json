@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gothic-space-467703-v8",
+  "private_key_id": "f9bd4d534ddefe1a3409b6b1c064648df6aaf471",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDQ/FGHORcEsC2n\n6xSdD81PuvhRUcZFbPouOK8sFGbky844Fh6Z8QKu77IO+r23fcHDLTj2A8ZNNFMk\nL3e8mn6QZlo4OuVtWm58LD2yTFwjOmRc4LrOeeHNf3h8uz9eCFmTgN3x7yFacujH\n+V/314zK5oN1GfQvurZ/7CIKBVUm/yp9mgCnErMjLRak9p1AgMwBwPvbQ/OCdgYD\nNizhH076pDhepV0mTeTJbwZghxrTaWqjTKS7zu1HxAG4TR24IREfv48xk2/OZ7js\n3GGDcdQccjCLyuzwSNaKxSYy6Lhs00NCtSt71WUqOuqKDtRuNKjR3wZKRR+3oLAl\n6yIbnLpvAgMBAAECggEAXepeCwotXXZ89f6vU0vUJLXtvMGme/GW1mmz0vfSK5Sp\nNkw+cUi9P3dJSfEFi+2wQzFR7UDR/0T57gOE6BV3thXBCo7xJnzitNu+2B73sv8d\nNh3p5TshrdNQhqExP2U6OA7L7trbXsXP9XoMVhkgVNhVkCzbLw3V0NQBkgZGd5CY\nPm4wkUdxFTvZWoQiWur56Gc4aZRJEt0e2Dn1XMe9cp6M2/km4yvLGY+713aQJ2+P\nZ1gL6S5HuBg4pIvs1ifW6OOnE6md9ve1P3OmJN34NVyR83IYDVnKxMH2Cw5fq74J\n27tujgk2heDP9/1nPAZUo+UQXauWFEM5LVdJvomjnQKBgQD9MM+fWhL04bGjA0yN\nmQdBNee8e7WrB4bllfyMezYiNVAkfH6I3gegj99u+Xj7dS3RJK8RRsTwh8iTCUOS\nJMl30EeXAPHbnne9x0h26sHLTE7NXeUSwBT8bJEg6SSg0EZdT8CCuXqlPboqcfpM\nMOLQsI2CvJqrH4mBnpO63Xw54wKBgQDTTfFehP+wGVMY3SDNhwPXgsarYXHT48G1\nM0emltjsOA/X+MlFdh2poUYlpBR5vdL0dJ6vt9Qiot9Pk3/ng0pXtT3K4hhOJyt2\n8eLGq9O2DRpx2OrpRRQPHluQPyu8mkMzN20qigoUqNXL9w4aMRxhj7wAHaCeNItQ\nrzD90NlTBQKBgCkn7wfrH1u4+CQUXDREJL6/4Wxs+4nSjmXxbHz1ZkZHPkDAD911\noe3ClUI3wSe203zEpsR7KXYjzEHCZr5xxmH4dDqih634Y2Rw6WGTJW9DdyfA1ISo\nvoCNsUWVQEP3twhh91wIhFwp3YIaxuHtrGDZ4hbXS5j3ZmWwfjkI2bGbAoGAdlZ9\naeD0TUwxhIg62b/Wf/iGiO5+0BsKng9E/mAWxlwzS1HSbqtSu3BNl8EHkpKjtTIm\nuOQr0uYCSE+j3yVhGjOvkpMC56n6Jpga2Abc/2ThPYctMEz2ie0HfIZUWUDPh7xv\nz9YVBTL04VDQPgzpBx53PF1bWZ61sw8aUduICn0CgYEAl0Mt3/6UDxbnVX+vBP09\n1v0NBSV9q2as90I1oah5CZtUNWXj3aFwjy6KcTiGmOHp2De+BEPhRzKsC68zqyzs\nlGLxvK15YjtdeD/x1SzPaxcc6LBC0m9MpLxLOpGTNwF1VYPPt5iJvZWDqoc6nLye\nzr+p6pUEuNiX44vbvMEwW60=\n-----END PRIVATE KEY-----\n",
+  "client_email": "lucena-new@gothic-space-467703-v8.iam.gserviceaccount.com",
+  "client_id": "113571475867161621768",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/lucena-new%40gothic-space-467703-v8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

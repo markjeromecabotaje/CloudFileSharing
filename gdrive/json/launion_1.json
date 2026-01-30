@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-3",
+  "private_key_id": "dd4c06bf1c774804e7b292696b0cf1d6471a6ac9",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC9MSUTpMgAJoMg\n3OOyIebFrPpcIg7UBHa6yv57fRey6jLhmtvojLGEuPu/IDOFhgV7WWxvX/viz6VL\nA/tVRG72UKZvhQ/l+M066Ill0PR45RZHx2wI0jEXTRExXD183l6b+bFTxnXIFmEM\nSJWysrhF++FZPhL5c0vuXZiMJYoKCa0beVzn4mZPH1EJf+h6W4TJkEqgtiDGqh+l\nz08DWeDAHwvulzeEFPDuXwI35Fwwm2WeZ3Sa6tszIUdMuHgHpTtubY68+lXKmPxs\nf1HKQmLPcpFzeUH4tZ8ZX7/0vNaI7X6YA7TD17E7EuwNgR7ebHMQ1gziV4mFXNap\nRksQRTQfAgMBAAECggEAR4w84dNo4YmvAHAY2iZxACPdIJeutOalQhn/qJLTshFY\nwbIPZUBD6BYO+qZCZcYb75yPYgVSHGH7uEVeuM3jCtrQPo97RjTT5GnJgExIECpO\nxUF5LVLURuQZ0ul3xW/RJrqEodKFe3BfLkaK+mQVRT4u6FGN2nGMby5NQP73V7jP\nRsZRMkCpshL5pKVUqbnDMOXKIrefhurroMMpWysSyDMSdD32ndyEr458/0ZeosFg\ntrCBXS7rEvBYcDbbgAEmwzONukaqEh783Svcew4fhbD8GwDEArR6TVVtBUiKlAx3\ntyCJVv3/5M84UZiA0YxenMeSBmDvea2er5ou3LCrXQKBgQDqngzk26zMJowWQa4C\nIDG0O07yT0oym7UDi3e8oxVByjFwNWAJ7O/hSW4lYkiydW9r6B8wZBIhGz0ZXDtw\nm6mzkTs3ps0Z9oCv2ym+YNBg/I3ce4eLG91vbygD3FzJYFsXolwe1ppNq+3Vz2Oj\nPCb1I8PwZYaYJ0WGAXyZW71+TQKBgQDOb0GnxwbmZQjMMQQpsmpXTS1nia5ihNDB\nmminn+ftvhiXS1S4eKWbAL0Gm4OGZOtE/plJcFR2AXu6dHrndxcA0Y7GhJ2pZAuA\nZv+XFwNtx5aTM/pWwvm8Ha2xn+Q6dJ5ywnDPpSO+OrrKGVCM8zE9e04K2Jm0ZOGl\nlBYqYXFqGwKBgAilQFZinfB77yeWzgG4C/zXPqaBM3u/7yCtUAE8hTkCaWX4IYzc\nFU7Y9N0dzQ3+c9enGxceaOidZ1f65RnWMp+yV1tKoz40rjNMwTIJwUQBqnyYdLs0\nkKldkDzsLuMg0NqDGh/syozYLBB37vUB73GTGtJN+3K5577zaRMBpW71AoGAZmpo\nBlcFo1RI0xUWXaF4hKtzdUSnUZVXBFYYyeDZbee7x4PGGmcwsf/hx99rl0eGOYqe\nfgLOxGTj/5M+TouUzAErdm3g0mMiGaf/8fOm7dXxbEKDVnwQ7jVDMTaEQkQNQB4b\nXckuPHhip1V70xHsQfZkt5jSWN8b28vmW0xQujUCgYEA5uIi6FfKgxOj524H08qM\nrqyghRXnz3lOW38kcPbwi3gTQaFh6F4qAB39gxEuJxIZlFZ5YoO0o2fAHX8pmFMB\nik+12LV+tgjsnBSjCmNY2pCGEAgc0n4fjd40K5vWV8CwrAlwXyc7551i/UkoVXGx\nRgghq8hpL0XHdIRj3osEkQo=\n-----END PRIVATE KEY-----\n",
+  "client_email": "launion-1@cfsv2-multi-3.iam.gserviceaccount.com",
+  "client_id": "117259077320220484633",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/launion-1%40cfsv2-multi-3.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

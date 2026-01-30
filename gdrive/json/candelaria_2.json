@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-2",
+  "private_key_id": "96a0cc37c44066f6328f53bdd1d182f0cea3709a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCkG3t/i7n3EGdB\nvlXUUTq5b6z0pvzp+20yXpEZSwWreTfJPvwSx+6zPVf1zh5urU1TZf7GqbS3uWNJ\nVyX8IXhS09L7oQmqMTgaC752OxSqYAjiN0gFGzjjAasEBhn0BHdERPCngr4L2O+H\nxNDDQ1TuOejuADdQoTB0yBWBuj5o4e+k9AZrwJU+LhHJDqE4o62UOQUx0qLLAPgY\nMmzW+88lfjMEB37+eeULXRsgrF8ZAsDrqvaVHJNB9lPm2r1M3IYsuxG7PUODT4v8\nw9YcrQs7LK8/Wc4EnBlcb9BDZddBjAS0rWFVfylMvbfqtHBEUxc+x+aOoFMtESiD\nUpaeUlapAgMBAAECggEAAispoxZOOpn1LrDZ6sHjiiY0BYbMOQ3VOV5h9xD5xf8x\nNJKQNhx9q/vw/4AuALBU1nfWtEVIwcmcVVCRNuSc1dBeMtcjvO5kqMXJX6qDyTAW\nx0wrzRh5NG5rVioRT1CR9b1I+60I6fhqYD433tqzDWkHFK0R+LnBPYvUKpg9gU6J\n8hJgSZpRCp6rNUinafIno3D61ORv8h0hiIaN/v8+gxYWxsRfr8igNurxZPdwFyzr\nAQIUoArYD8IzI+znQVvwr5Enrd/XeiAO2Hxoi6COSZ4TS2IJtub23aA256GB4Ceo\nV/5rxAiB2TxtUD3LeJ9ef6xG0jGQVbLIAF2QA/XEAQKBgQDN0M0jcyZOOsEEQSZR\nScLLL0B1YzMQ4nlkrhwvfXpvUJc8X1jmPmXo8BJ1r5WwJvNWKhCFLEakHSadcUvj\nJEQgkLnGODdhV2rW5htS0rr/S5at97iNSDHSxVzZ94+YqoGaNLWzXR7ayzisFBN7\nJ8t0vQMYGXD0hxR7UGSd9ewaqQKBgQDMHzZo/nWOVTUc0UTQGDFMiOzOEXjbiLVm\nNy5chRi645DmG5QqquAFjYfRDo5rqd7JlCrHSylvN9l129WR3nDljUWwpZbkuxNV\nj3uPdZ1iEFCNoI5LIvWYdNW9WmijKyAX9W0j0QFxQMOQF9/k108BGRt637uZDMvO\nkggUqLXcAQKBgG26MGQB9B4o/NbD1SXpaUziOD9dT9Bkrcubd7Np9mh6UucA/mhi\nQ/rYYz8TCX8MhRce/gfB/zdnwzqVOJw0rY2fGywutHfVH0TLES4q4z9QkVjWhTHt\nl4KDbmlWrtv5q3cHOwgRUW3cgq5bVbeHE9V9H7UteycjDSxhRANjJSlhAoGAEk0q\nH7fQ6nYRUQgiV1YT9XzBXqiKYYScXxHLglgco4UL1NXcLwcrFtRdvQzFEDom04QJ\nYd0HVgV35e1T9MQw8yP7f58ZLGDplt5Kgc5V0hkMX+ZpW6tCweyXzWZxw092jS9g\nHbn7mx/naN/7HxV+6+ZIZHfy5gITs+278748sAECgYBkyLjBZda037B01I3vNZxW\nIQfJ2lm4cST6h/oBWwWE8h0L85oy19eX6lORvdfRfgqAWI56QyOS+k287/Gu1PhO\ng9qCfUF3QujtA1LbXAP7TUew+QPyUXT7sp1bflo9DA+gAvJ5zttU0dOnB+4sVqhV\n6ygge11ne0CpwijapQIDyQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "candelaria-2@cfsv2-multi-2.iam.gserviceaccount.com",
+  "client_id": "103410364391173609057",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/candelaria-2%40cfsv2-multi-2.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

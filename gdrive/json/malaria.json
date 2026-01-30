@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "801ce4d546ba9761041890593c96d3379c5bc26f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCxQDA0AIG24s+w\na8q+eYLJqDBOjU/xZYXdf+bMMxpo0gdp8u6TSS5BNOd1t/YFbDdixEhrMjeuaFRW\n2bFv6/jSHwTDuj0ak6W2M+oA8yUlOKINYu3dY7utvPHYjOdv0cBvr7HtGy1wCEPu\nu2iPjbivwn0j2r9PKdGirYet558M2eZ75VIH6Y4qIzKQQq3RMRsF26g+lxqMzpeP\nj78b8D2WMF2a+dqeBgouS+XA96n/og3iHeGP6rHdE5h7bCyo0vqV1MlpUi6Tlxop\n4GR6DipKu7tCoIHaLfv40eu1GGZr0VGsXcuYyDLeEkVs8xHvavoMbLTaBPB/c8++\nJcZ0iXhrAgMBAAECggEAMKys0Ar3lA5y9EKVmXrq1I/QPDIIKwUzHqF58sdx0Ckl\nCg5BP8cP4a4yhZwv/ks6Zm/6Zx2SNt3Fk1gSpuaJHMKR32HsV7kF/6P/9aTPpYoI\nzl5Fbc9ugYZqb4o6H/Xcv47i8HbPIn3SkeN7Ejjb58Aj902hzY5xWBgJM1Nw1Oko\nNkkq8pOBKM6ZdL5ulQzTwSjT5YoI5Vu45P2s6xBjNP8hgLEbK1d8DELI5oREqTRW\n2PSVcviiw8iezJU6nT+MLICMsHX+RxdWrwzOW05Xj1RSxyGtMe5A7VHEJ/2G09jX\nCBOjCZcd1CesP41fWiTGxsJtgq940U7olPccja9sYQKBgQDodCZTU8NJDHbSlbxr\nPNVfpE9ms2RouhgdZcHaSho+t7VZWBg5MvQRtn59KEXYgbkt3y90z8VhKuID/dR2\nPIDfM7gDA/l3JIHf6nrjY5KsDxL6PSoGtqUY8Kl/ff0SbVOChbjp8QVS78KdZD+9\nNpXxRqlAobXJTIu2H58ZwsCUsQKBgQDDNIxS2IeR6PmC2jjUuvjm+sf4Vrl3aUy+\nASRsXpkf6+r/8IMnG9u9qskjj2ry6bQhJ+i+Uhpk/RSnNQ+fg8ZYJmbIZsJhaqZ6\nYXxixgvueEHzimY/ALiDRym5gD1prmlmC+9cHJJHDirHzvuFqVb6ILZvRKgJEwTd\nH7Q24APV2wKBgF8imkTkNTqCVWceTTz+ar13+98mcGPENfZiHRJ/3XnpqdjlCxTt\n26IcNGx4vQ09GlLB0yRVnIyGBnZnvjqdzIiNHDRvvfua/2RrDNxfdjng+X1c5wRU\nYAFzDYvWPmr6P4FdxS5JrEojQl00GDoSSw+yQbbn+ARoxY1GJ9FdOYAhAoGAQhK8\nWKJwKQRJyG/jAqaS72P9YeLA/llHH501XfUbMYHiVmVrj0ZPt8BiOsYltjlCvmJK\n1njl9D7xybMdKaop7dZ5veWCcATwesYamzhb+4j7EdtLxpGQ4uaoieCNaQMfK+po\nR65oGOMDugQmgNST2zBNcBY2JnQolkxP7K8gvTcCgYASzWq017glLTjSGmwPCKIz\n0UaiMQwI/FtVKkSH+s8bsCLaxmbPWrbYAIrmSlxPv4ma2QNaGqd55uziAAxbQdup\ndqwikR9xn3diKNfKGsR3HsC/Ne14/8Zbu+mrtQsVcHDKh+jwVmDwJccaIO2sQ+/U\nuKJyY0sIIIOgeYXJdphAtA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "malaria-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "105598337522348796709",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/malaria-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

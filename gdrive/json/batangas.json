@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "6d6891953a12be970348a1b4734e7f3ecce18913",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCwD9aSqBaSqPI7\nQdkrjsPhVBn6Wf0b1v4Rw9Xo4oI7q9d3vn4NDircDMX6n+xphvQAic7e4oFBIBOG\nBAAYsng+L/aqBMJKdB9I+qoptyisLlBQ3NBEdYhrioNR8AM+TFct+3Bmgj85ulm+\nPlQlmnSwM7ggWIoFNoIX3Ekk0+DqipLU/odBS01AyRjTjggipDrWJksbOQSymGiO\nUMngAMnrb9U5t3Kn4QktAPXjZjOLq0cBoRS4MJ9imtgltX2omeLA0FeujeZpu7Wz\nidrcq2Wx/ePVGeCQYnNZRvKMymyaROrbMy+WChR/DWbID5RMsrT9F9IJzcW/wJ+K\nFx8gwaOhAgMBAAECggEAALOQyRdh/vkVt3xuyY4R1XQ/XDeujFqr+Rvy4Gz8tyCk\n8niB7dte/oI9wuxRHBGj8XLRaD2oswiEuD4MXjOb4hL/UHNZFcBxPme6CiS0IBrR\nZ3Io6rXBEqIBBm5yIGCWMh33o+gPxI85NP0izvmDcZMV9m1kHhr4zIusTTNEYger\n3oUzIymNHqi5RHQxDZyuhTDoSdWZd4ReGFmB7uzhCpkHgY6UiPT1pGXIi8cxR7s6\nsXMLHoGFQqfT+GIbX26H1YWiILp7pYMzreLHT4XcDLfnNLH+Q5GEC44UpyGx4U+D\nw+nNXnjtbW/GJBjhSEKk8A4yTCN6GMzA7v3qXwkD7QKBgQDXDlM1viyRBvIytl1h\nYsNcTWEKCPqwGCe00n6WfjXCc9OoobYxQ4f6zY6WxZCSZ1r9iI76XfcLHbjWeAxG\nDhRsSQ4NhPnXiqsz93pQNNOkpA0Fy/7FW6sgxvXYZQ1ezjoURadDn0XGRZ1U2F9W\ndPAyXqsXwqA2G2X04StELa+K7QKBgQDRlPgG5raO6v99YOAcqmeN+HWafPM6wGkE\nBgN3hhsiPrXehFr7iLhJqSMNmGW/E4wSwz5GnlHnd19Lak3ZW8qhSD7ThQSC/M45\n2erZQEIfqv8bQ2AIKto9pvgVd9VgPZVM2KhafPbeTxP6Yfebgt9SW4gngKU81SkQ\np92w4c0BBQKBgETU4O0ioUEJ6BszI1A4PC8e1SBRH2udT5ggh0PDwZErYWNn3tiF\ntNAhWrIHKe6yBf1/58Nar+du6+o5IjSJ7R97gnPxS8YhLArF+vAQ+GyJ1WE1maWx\nYWRsSeOo9E6T0yMJ6C9MmxiKz4CIgHs7kmWMx1YjhQPMYSWvrBl2RelBAoGBAKsr\nJIrWYSFGcpXeygr/bYX492vOQwSn4t0DYE98+qo0V2s94+TtW73lYpiW7/pnp44n\nYbRhV3lY+D5qutwb6NliXNV6HR4yBOggv3rhzV9509Jba5IgFZAmzxURgvaQNWDG\nznDhAOq94Q4sdwLOlz/3O7MvkUSmv1w4DYqKUFlVAoGBAKouOIvhL9DAYNofDpMp\nSFdSrnCtKd14p9/EUycbIMNpWyPCMY7zOyPTozmiz94t6HHdW2cCsQUsPG8RPqGl\nu4FYnhnkldIcHhtGvLsLWSHNYUswDuvF6hAoTWJ35jogaffb0NCEZ8emfJvVbX9v\nXsheZaPvJvV1YOwepzw+qRCT\n-----END PRIVATE KEY-----\n",
+  "client_email": "batangas-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "104360836040025514342",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/batangas-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

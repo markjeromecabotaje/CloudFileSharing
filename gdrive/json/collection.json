@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "da0fc1f69d0b92a9a772830575e1d8aaf0ca002e",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDh9vnAHYe6CFAe\nzeqRji+O3fT/2yHUZxqPR4sOjxHJySECojqxNZcZFBbFFQhfdYX6FVYAoZOgkaGq\nXdM/1DMuCsPbnGEaxJQMlUTGaijIf2/4e+A2K3PQNi9dBr4Br4dw89MUy9Kk9ZYm\nC2rrNSL7RF7MNxX5YccfRRz//wsOrHFz8Gqeo6O5n6sTZEt7saiGuxFNhbzyhmN2\nxESSCVYODkpPK6lizNf/86TljuA0gFgCLWraq0P7Nqouhv8lSdyBZXOKYcqBGAJy\nZWjjrwTJxsiZYsfG2Zt4jgQ6ZvMEoPTOBDPxwWUrTAbKA1cT4bLdF6WlHpcb0eRo\nBC4IjTkhAgMBAAECggEAAIhN1AYiqKO+hu8C3aXe5JP+YCzJle85bvtSRbOblC1C\n9o2SPc+tHPrO3dcVDb18SxqB1PgMf0CtHeA/1G4eXcEG2S77z3YQkzKfwcO2jiux\nZcYRjyW5yAP1BIxTYKjKmnw88ST2HBISHX2jaxXVMiu+FQzHLcrZyW0sct/Baxll\nX79VcFSgt4P7pbJSUmo0hJ5c+R8Vy5gWJER514etV8xVvgXFnvoI1s4dcs8kGu78\n50kK6x5lBXXemvZjlzLq0t72s53hnx0On6HKMQu8FfsEv1TNZeX4WI22v5yw3h4m\nDcqUNo32cydGLE5GV/FE8D9nSp7WGLL0v4Nfgrb0TQKBgQD7v9ZdNO42/lJ0ueZP\nQGLR5WjUITST71BgwmEswytgjSVk3nl0FbRTleCUSmq9jSG7F5JJ8plZVHKWlQGp\nkWeKHWCEmRVPnjLbXY4Zlv1cJd0DKJhXfCHzraTH+bEBoh8unBmCGsmhYxET308F\nQB9e/yLtqdjtShXjqhN+4SCZZQKBgQDlx6/KUzNIa1xwYV07SR6xqJBOtqBnJvoe\nu4IH7FnfPJLzAsFAJqeyk0VCt5t+Mbq+2CKsmEQjb66BsA3nkX4Po1Am1MyCLLZX\ni83IHv49FjLXCsqQJERAYHGzAAgpmQrVKRC53wmPg5Dh2KU5aUtYbw6VYX/5elyk\ncbKojsBDDQKBgQChMpkkXXwbIoXR0Cc0n9mm5OpWylxMTXR+QHjQnLftvvMuv3Wt\nayhoTRPcYDow3Wm3zsQRLZIbrQMigI7r8PsHaQAgZ5VJwdZ2uFUA9bmNg4EdQKUr\nf4SN76YPlkZM8W5d/f4nXNe2yyRoQRjsF77+qQfIfnU0m7ega4rIN4cUMQKBgAwL\nIlidccOq9OZjBAr2cyhmqGGnytJ9RYDU3STjK3a66wzXqR9ep02B0JCFpR3BJ4OX\nOoIHXRLqaKAdhS0NACl7qtjOMIXmKAyApGGH1lWHU1TYGPPjIrypEWyLZOIhRmMT\nyu+jFBI0mCRuQYK31R4mfAIyYQ3HbxGjb/TLvqIFAoGANFRURspLm0LdG4J98xnz\nJ+NE1Fqf9f66D66V+WmzjqwN+QXLgJAnaP95kxn2mIvof0toNjvf/sVS28EH6ZlK\nXenYho9lSwwESvUo2qMY+KeZGb/ZuATtKe3ttbBH8vsqphx4fPU71GMnmkNh3gZN\n/r4Wwl11BpQLVH6LGLr4W6s=\n-----END PRIVATE KEY-----\n",
+  "client_email": "collection-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "104296815852457692178",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/collection-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gothic-space-467703-v8",
+  "private_key_id": "601639a42cf03b999b0445c1c27353519ce78d93",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCmswuSIeQ0CRzz\nQlXEH07bCZtPxuYBb4JYHAUlIEMMfA2fyy5uFsyD12Q936pJHrwwlNFdoFziP6HL\nH+Axncp1yKOEIk7AP6uCeNlrJhxqO3AZddfHHNkjFF1mdKyu0//7MzygvlQMC+GE\nLjcOnIUwUZiRi3djjsq5CW0sJ7DGLPkaIAZt/Keu9RVKi0cEZ9wRJeSqZD13k7j3\ncEA/AbAKybw3y1hx0uEd82lV5vXg68Z1pLbqI5ERazYv4qq0PJEyZp4Q6oFAsKhg\n4YiNwU7wLiu0YeT7u81xMo/SvwTQHCba/yEc9kJd0z1WyPYIRqcsDP0BVcoQcVjx\nviKt4kb5AgMBAAECggEAIppf+IGYgUSzAbvvWbq1/7nKx5CeBgZDpE6Mstwzjs/h\ndB4VET0iTuvTHxTioDMFFYCOxUSYg056I1QGkcYTVMfFSZRljHqq+3Zii19p3pNf\n/aj8lZRjbmi3yqDFh7TyGg7UsvlPMQD2Wx3Mx/etng4SAYRV0BC//BD83IGQrFIr\nhdK0Rq4e7Ek7LdvezDNz8FBQ+z84USD07dhatmS8WAo2ZS1VJ0l8shGfn7MYbiXE\nIO3rpx0OMODdUYTmD26BNcRdoAMgM5+CTW9f+HrC8Bi5w1TKDjtPyGpO0TItApXV\nsfUxg5hiv3qN4aaJmsYEgc7y49QECjBdJJ1PUThCEQKBgQDgPfJh3Y5fUOhiD9Oo\n0WQbV6gFXuZpcYjUWT0ukJSvcVP199d8Fp4IpkSy5xsh1fob3om1epXg6fHlMK8h\n8meQOHo1qrOYoGTxBWCmhjKPlHyV3EBm7g6BITnSlUlvJ9HHt8jayVHB33EOmpNa\nILaD67xDuVvcuPoKyqdWYjLluwKBgQC+TtnTW3gwPCygIJ2jA+1k+PDwUIfsQS6v\nC/9FffYFZvrPN/qXZT5BQSRUtHJnGc54taCaN+oFs7kuU7Ck5xS/QjrtjFz+BuWc\nd7Lpjzi4+0bQjipsdUz8wUq5j6M7sWuPsR7gBGuz6DEBHdRL3aJd93ZYuu/rHgai\nvW+yDatA2wKBgQCfr72Br9MJUYaK/pZN6/8L8Zo3aONQR4eXII2PMWqQnXWa/Ym4\nViroIe9eL3GE4OohGpKaZ9d/uVmHSuoMlKDndTCiMxN+Jwp7EMdJDtvGn4kw9w3t\nvq0Zi92vdpw6yfJ79QbVtvO/yiyqp60zS4Rt4VvKJp+iSR/Wu4X64Cc6rQKBgQCJ\nOSIoHRSU807aR6pjGTncTQSuw+K+oGGhJu1yllkHnDHNqXewIvi45NflnBfB8AHJ\nWG3txdOhOO6WURJWVanIH2GOWF/Va/O01zrS3srv14BAccJ1Yj+ZIWdYVhJFwLDm\nc7jnn0hp+Uscmv2xlqa1SvKzGFhXGNeAEUixAtoxcQKBgQCYRFS6srFO9pxM3fKh\n/MHWD1yiPXXLcimV3G8yVIPphgIqrVXwYljpfNOwKCtxRjO+11gHHHZkcQ3MwGVi\no6crTiAv3Z/oMOEZh6ZAmoDz8Zp3RsA7XlB8HXFT2/US929GLdwsiXvp/ahEmNmy\nMjUwcRS2OmAOFxFS/wTOeFExIw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "antipolo-new@gothic-space-467703-v8.iam.gserviceaccount.com",
+  "client_id": "100524769322537919400",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/antipolo-new%40gothic-space-467703-v8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

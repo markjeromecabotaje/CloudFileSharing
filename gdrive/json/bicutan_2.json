@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-line",
+  "private_key_id": "39095059594f58ac54c128be802175e8ee481f99",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDaiFO9+9qyPYuk\n5qnViAOiQWSyFPmVTROajoIw4gC9KxPIoOjwMHcJV9tLsvgXxlKo+/yjDr6nmYjC\nMV/sO4iTZAYmX7zzEhGZTiWzXTf87NxNgTKVwSagUY6FBCs4IuKRkyMQloe/6lmu\nllOFXoPPQ7/2yTZU9wsoNFhT1qoqLb3ADbURDjMTt+YsXt9qr9ldUZ36VcyOsf94\nLxoXQ+B+QJ15sqsMRR176cSyvcZtJwEN5Zk3aDsKWDRamQMe3awiqnedPSr56Slp\ngQ0Xb/TpcjhuBLCO+mfTBFGUHu2iIN/bOSJTzo6ytqurFGUt2/XfyyAs673S1wK8\na4Uct8NjAgMBAAECggEAJXaHfKNHa5T3co6EgPGvRcqWG51S6BBtkuppUT39SHCx\nFIzZQgvc7EIeewy0UUcTdpq0RbPKZWsBseDLA/F0yWe1UjDJcJYhZDmsZuJNLdPh\nNHw4ksmo+ITivNTpH9eDJdemhDp6DSF8vFxS9yMrz4VazFDUOp6bUAohNkYvp8kc\nZpClhYFHcS2ZUhHi7FaQ65+aIaDqDb3frE00iUZXPVQ3YCrmn2+6gsKnZf1xDz/C\nMbrncOM+zeWDsr7pt1RCmobtMAY5Hxn/4aPDGCTY3DoTnEvcd/BRMjRpofCqQp2v\nXAtORsXK6JDZt6oK6mn3dViPHwYPAXwvJ6LEZObdIQKBgQD7T8UGcKKqu9Pj7lf5\nhWNkaUtGZGHCryjrBaf0j+VqQ0g8jrf1jmxFzoP+sG+I5EXShQ5z+Y62otSlRyJY\nkcHMhoMAmGL9sG4v4dF1f8+WcmCAhVDSFq5J5uoh+iSs1TuIted6G9UT6pMuoz+l\njx9XWTSXTnK6h/hUQAmW0gUaUwKBgQDenAJRM2qq/YVMjgYOG5YeLhge6XCd1II8\nEXCXm2aP2WnKefRswE48oXQ3VOKwitfl1hUejBqOJ0u+GauQjAQEpFhTEFmMBgf/\nTZcDHwtq0Dtlx6zPjLfqAQdYfoOC096efqXAsF+0YGCAr/lUWzOzkqQyEGpWijXe\naKbVtpswsQKBgHejJvmE33uGBT5J9emcfY+MrMArA3sp5cHUpHtBkYZ/10C09JBa\np+KniKDTn5U8jpzEqPe/Axig9bhk383oPak/E9hRszZwKlRzHULhgJJvis9EKBCL\nqZcW7bkVGyaIMFpJtpOj8lET59NY9fC77MCpf+bT+rwgBLEe9zGsc69vAoGBAM3T\nigDyfYokZv/lwYuBzkeRbxQF2+7S8qf/qA9FzIrtB3gDUxDKrow47G/MuN1rQzxr\nuZNJD7SoeMwIiC1aiMyR+Gi1EVb6rKJOZ3anWbMlXgY5nXs6LULcOKKGN6rbo1cA\n2tlTOupYwmG6U9q/iQpcaB0yOGBT4oMGWFv6P3vBAoGAQwgKYJlxI4ZbG30sXacD\npiij67XEO58kdhIo003wTfZvu7wmaNTU6IdZmn63VpTAZneuxytfB6m07mAG1ZvK\nXIB/sgkFrOf9Q1LTESJ7tCgJHQvI3kP0bBxA/1UEqghDUtdnHlf7ldVyUs2O0Gqc\nOibeayDISBNYF+xklc8r3fc=\n-----END PRIVATE KEY-----\n",
+  "client_email": "bicutan-2@cfsv2-multi-line.iam.gserviceaccount.com",
+  "client_id": "100976312016267915306",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/bicutan-2%40cfsv2-multi-line.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

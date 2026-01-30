@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gothic-space-467703-v8",
+  "private_key_id": "9d7dcd9f31c39278610d52883755f73bda14e112",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCgVOYdanPRulRJ\nU4fZ7hCFT1wwmZGWerHLMVy7WrQYAf/u3DK0z0+2ZTn/6B7OnPIdoifW0Jdg30A7\nVWFYrND6zrK1HO0DPO3TfaXw+BNtBHDp1A8ihLBMjL1ALVwTIkXGhqE3NenanRK3\nepEnME+HqrGu5OzdwWijPnMKkkcdur6/KM/+sUlNIQMHa2eDVrgNuZRT45W9Vvid\nQJWdL33YXMQbxytw3auH6BzqiMAa4TAKeitqECsA1mmZPRvMpKhLiaY1JtZOwY8G\nlOfkNvKagKx2dvVyJwHeUmBO/0Ptegky+iqdSZHia7UP2thshl0omqUUhXUDF8nu\nlQ6GEQbbAgMBAAECggEAS5M5VSxUo8uc52OEaemZx/z8i7wXsELtg8Yk2/uJYLew\nmDsbe7cs7+EPUd1siB/a0LUa6lswv+z8Lfu1A0OSzmaYPl8AKcKSqFpV2hxVq9Go\nF9Bpwe+h2rOMka/P8wT4tvfHDmtPbEkWBX605TAUjPKdBr/KF02PsUNCnv0MoKoj\nNnWpz/pVZDm3VrAHVBz6WRiKteqDYVHyB/kzitd7UdJn3z/5arHb0DoBx2oqIzEH\ntqpgYHfx8oPYh+DFC7FiVBKM2Mfree+OkzIiqVsptyFNnUtpOnfdikdrat2+dlB1\nWzxEhhJ/C2RMWQ9v47QvXx+GX7PIs8VFRpuMPh5iYQKBgQDMc15eg4/psFvV60t/\nwv9jDCXU8fxyIiYSo8kvLAzcZU9eUidE9/cWAjdCyHKNTrSktOfBtydDLpYxWc/c\nozljSx+tj29aAYqkrz5/mzOJV0mdC77mpyhqe5OBvUHplnBhLIo4TcBUkqQeZKqN\nKfHZaPDPo+zCyWBoI8ce1msVRwKBgQDIwcocC6+7T5wTnavWnN7aTybs1zxZ51IE\nr8CPrWfst5ZqlI5tB6yOA3iu5Y81PT9yk08QioABjoPh1XnNVCBWwblrNiKVcgQ6\nb7p3CkhdvcU5hq/qag+6iacwGALzv0va6NKpmSpUCQw9W4DVyqandFxjYoYhTqY8\nZw5aE5mbzQKBgA+YUT92W5jgufCUVRr2vdJJT+1xU+dE0ZCka6ksfAKnu6kfLR2m\nqHNGUf7HGW3L7h2OKwtstBL8z7oN9rwGu07moRD1GvJLoc60C1lidkjonpXbGoGv\niHau3G6OCCQQNJxE8Hog/CW3Vct3tEa2R1tlFNFR2LJ29+KZsAubIWnrAoGBALXS\nrhZQj0x6gcVSXDv3v+7BGWQQXFygoSwVcbWvPBys+dJ10bj15laI1lixGM8DNd+z\ngzxb9Ct0xAVZrwNEWjW5JxHu6cuohCPY5WzDJ1+fbGz5i4InpS8xVPa+CI5yh2Uw\n0PtB+ZA60ZcQtNLsw5uOS87HgOvRq8WxINJ8RfdRAoGALOxlzLGD22eIykrfxYoU\nCmJiL7k2lpVkZvPl1sXPR3S5t8Ypd/L4GGik289xuvPrm/f4iQGd6uduhYY5Ewmw\nabPUT1p2Pt0JV7H7vbNfpVZZ3Woyq7wMxq20PnfgmrgvjvQM5PhLx2ydJe/K5Hs2\nUkCPFxj0kvNDNvH2jIqwddI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "alabang-new@gothic-space-467703-v8.iam.gserviceaccount.com",
+  "client_id": "112038537798648539138",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/alabang-new%40gothic-space-467703-v8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

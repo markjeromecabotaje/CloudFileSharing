@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv3-storage",
+  "private_key_id": "daa3726c7878744476c63c6e37e54d6c3aa1cde0",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDIIQ7fIbhodloq\nu6g8lYL/IXsejdym7gaTvsuuQNuQapLRvGml/B+eDbkQi/LyhVP6hrV/df6k6uQZ\n9YA2pVbdPUD2JFUCAYJ2QzFEYHz32IeqkQFwlIHzSyQRGnO0NutRoM7VjodpKZiv\n0btIADQgqXLBAgJTQmQW5VJAEyEW1kXka9W3d3HgcZl9O5+iTR1sxPO1wZQB9IuM\nILKUHmLY9VRfw/I5NcymHttXHdhfa6TZ1RLN5bMGiiC+33HuEGbmzhxfRPmQPSU0\nlZibrlw8ofYuhdzTCsNdY1ewdQhj5ybltS3OF2MRRiIhaoeMtoK/xwEl5kAeu+Zf\nNpSZ60z1AgMBAAECggEAHSYffeVx8Bko6ed6ShS2x0VPovQjqtapc5SLIx7EPCUh\nrFXGh4wQ6Nrz1RKlOKitwiQjxGRhyhCCV7uXyJ3NaJz23MMO9KNWprYDs4NgQFMz\n82Z6cLTYtqB/qNQS/TEwliuXZKiFVY5e9GDWZ9bLwOQdWDpcL1dQr7sH/1gp7iLW\nKXIjPaq+V9f1Asp+y5ngkcvGxAaxAo7avZePmr2HAd2TLQSNDLyK1MfbWJdVu1/0\nQo6wO/gnuRRcCzwRMf3nc4+7z5TJCtdlXulSmNK35Lrjtcb7fpf7UrMoVi4t87sp\n1y76fjD41rS/0CoAEI20+CU+LtdZUcehx1jRzBBjswKBgQD8PleSIofHnU6yAi1E\nvPFF9g8/S8w1OOe+ePjpSoltnWHF7YgJyfBAaJyj3t/KrkEndWQpBgNle/QnsE/W\nV1E6UrTYYq1n6ClAZ/RBvNM1uTm4XFU0OBTh9f9RqO0d0F21Ac2nMrK+zrqbx6fg\nHUbS5EHatRwHhCyfDOn0spNDcwKBgQDLHAi9gX4uOO/mBpuwPpuEw08KTomLN7Vg\ndaqoR1bFicPGltKFbMZpMVPsf7F1xUngs9cBSImNzn03OHnYma5HnOdb5pWl6jOP\nqvehBVwMveDVmSeL2nfjLrWef9OmPn2yPxEXJJzyePi+jU+zt4ga3nN7KMe/3IyH\nMPljY9Gj9wKBgDwwTAkMwEV7XcnQByk9xHyjKCQ8W+/fMj0a9JoGNSC4yxnFgg6D\n5xYXYDkh91iPl/BobIv1aV4P48SMp6BHmZRHI+v2L9Z5aU56/6en/OX22rUJIzOg\npir83f2IR3wzugh087OPv2MURSbiz0YE9l9gI+6iBJwuh88z76d57PXNAoGBAKrC\nsAp7Y1WDIxZWefBsQp4VAk/dBcCZHpGxe8As8iP0FjfRN79bW1i3UyKjnNQyAVG8\ngUgf7x3c++NARRi45BBrNwxJyYkLZTwldjnXYrOHtA6AzAHFtEO5UpKmT5AWO+Fv\nKnQ1oQoucJrr/ZVP+Ur1uUtTVtTUnQVQRGuuUWOzAoGAQV4Ixq3Jc40szj/4uqEV\nRsOMfF63AUisVxF5LuBy0NasEgSRhNDafhYzYXnk2M0jpaa7HiHsx0OInoPAxEAi\nerZxpJNOn4LASTta7OQvLCqMhybUWOfm1dyFARQzcDcywwhzJqPIHfi8R9jp3lZb\nydonW6qLmfUIzibT19RmZnQ=\n-----END PRIVATE KEY-----\n",
+  "client_email": "malaria-new@cfsv3-storage.iam.gserviceaccount.com",
+  "client_id": "109734825908094817679",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/malaria-new%40cfsv3-storage.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

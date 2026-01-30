@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "395299e600abd61621504d76c714ca765fd5373a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCi/eerBs7hl0Pg\n0okkhoa2qUa8Yumj8+nRkUmFs5yHs9dTlwa5UleWkhEGbRehsSyjMZH+rPzlzuC9\nKdcztX38i3/2QiIbBfnRXP1+w8B5rzB2CnCLb1H7QCiaaHFh9F7N/T0inWLfHa9T\nJfOPyWWjepvVvon0pzengVFYw6u9lbPVU6JCM4HbhlZDwB8FC/D2EnAdO7Lo46lT\nROyMdngB/td6bQ/gFdmfiPAroJs0RX0VwTD0OHeb5iiuZ+ghTcrjUBjKBts7kX7E\ne8ubBOS+XFo87HyyYRIwHjUDopvrHiHLTDfkyp4/WRpR1RkFmZHJbC7wpJUqpkhf\nW6T/BjeNAgMBAAECggEALKIf/x8RpwgPr/CnWoe2Oy32r17cwSdph5hkDEdnnWeb\nlwnb7wLD9nkQTXSxTHdilFveMWH4rQuuUk6zXjcchXxD8dEhWsoTo4f16PE883WM\nbT6lnCFDT2y90a65IcxT68+lnqV/rj6IRNo3LNBHU3GfW/Rd/c+Ot4F7n7WRgYwd\ntJuOt+unc+rVxux2Zuj4NQ0CuEx2vEWdw912QLN5xqKb9iEv9V10mcj0xKjL6MVG\nqc5erwy955erqM5dVIQELTxShq56eSSXNShqOtcM6Vwu9DGFGzxBEcwyeHtqR8mP\nLmkGDrk7LjUD6ZcmgKizrSxa5PGmWoATasxDLyv0hwKBgQDR8SXXab5EgZUTuWmx\nCjevf3Emh85qkn8Xnxua/C9hw2fWpK7DgBhWS3E4OLLkONHmhGi35WXY95TEFmqO\nIZZw8c1sPq8itKlvE2datNVm/wu5WIOLpRIjqR6xtO3M1V7cSper4iOLCtBhQj5t\n3dnR7T+YAc9wJPTgwubvbh/1AwKBgQDGv+vtjw3WVMvBZiqProlhCbAiDyTukvDu\nt2rprAper49mGmsR9emkk20/mpRo/yEPpt0Bb5oju66sPsdD60F8t4n+wiWzIEdd\nh7tqyHuKGDmYAdLuOygkU1s7CH9ZOHvZp9DgfTIkZRwEhOvZMnHPVsVggIQ7QGLC\nB3znjqwULwKBgQCHJhMzOgpXNYgPe4OziZ1RZ9wibriN2KLiRPXTbtbdu5pEDh3H\nEtYX71cCV1WqH33YRJLZF17aLn9hQAD2YF7ldHPGZBAAaobMT5RwSws506PrfDSq\nl+g2dq+gvJV9EDqR258J8njpEFwW0Ds6JOANCQqwQzITwma1riJWLfF6mwKBgQC1\nbvB+PdBg76nN1GlYHvn0ZraucOrDC8r78N6dkFsrEtMyXz2M+NOgVKEvpfqDWxwg\nQLCSJgItSqDrRqf7faCbrKVBtpRZ0Ea1wDm8Amacqv6woEGhDsnXV2z6GAjBNwoA\nqOzKch+7D74i9gCjlyREJa8rKEcOG/nLrLA+ZoT6KwKBgFc9aXf/r+TxT0pAL4O6\nBCCH7gtk9oJpoeRBDwwf2FZmlgDmV0VvgRay21hh2YsXLWLJPwtmIIywwkHiLTDZ\nSUPd8QoeIHkW7xcqQf5PE2X32UsVwIE41md3DfNFzbJAKwBUDi0x1lQ9t3Zo2b7+\noPhPi7OSOcMV5ncBuFS9qsrX\n-----END PRIVATE KEY-----\n",
+  "client_email": "las-pinas-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "106298769521904132206",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/las-pinas-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

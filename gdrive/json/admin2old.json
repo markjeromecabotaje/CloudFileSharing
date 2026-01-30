@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "rising-solstice-465903-p8",
+  "private_key_id": "e68b9647cc88605d38fab7b3e0f6c03cf5151848",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDbSMDLa5oSqCtB\n18TMypZVPf5SL5Ufzy3R2pQiu5EGCvVvLRZikOZOhSMeQRgP+mYgVt8rK9+qVpOs\nOCLMdtx2+WxV6xA/MHDufIrVFg8F3YSyJjo6IVgpLUBw7uxEl9+IdU52UJvXoe3D\nPmPJhzYi98deu5z5gJ4HHRctnJzUCRu99yAzX0OOMpXlGabhkhXF9RTIQX0qEuMm\nbwo5Ud58saYlxGuF4klA9qYe1wAa4f3W+WABLrqu/XvjJ7WZiiyg8xg9TXNz2yVM\n43QdCuhoQzYc5Nm5g64Q5Qqv4LWV0QKbhwN4JMIavFJwQqwI6XphheLRhZEGSDot\n2kHxcuv9AgMBAAECggEANmr421J95wzgRUP+VQMeaROMIkmoJH9147ruYasx+3Gr\nRFaIVFgYq1o7Y5XsWoS9pN9iHRTTefJnzciVjC+gGQ9fXPgLbV8AW5LBIk3J1x8I\nv+wgLY5aUkemUxBbxk75PGQ+Hzr0XcAT4MzCF0BMhUN/sMj21O0f6myD9MAFpFGT\nbsohQHsVZzv48HGo57t5Yj0mtInEmUftelDsgyxz7hxPk2rLwQgb3vktOslzR3vV\nmDU4I+RxjWEdcXOpXpwcAoAs4AXU1+x4r8YHyAE0S+SzwYjzr51v1hgkwYDvH/uW\nNL6MyJH4rD7PefdVjBGHt5pRhlkuis6LligV+SU8EQKBgQD+vvn4nVoRdBcelklT\nHj61XDAg9AaFvrcSyh/psPP1cbM2+AGGpLnqtJAYPh/GD1dUeNFHDO3cbYxT6Py2\nSdQf+qoKmsPMLlw6PeCKTvTe6pkD6h3AMjXimQ5/kPPXEEu6+T1qkCUWvsUb9DUX\n07W7vnLxPi8QXu87eMnjDInTbQKBgQDcXRa1bxi4P+Lya3bDFOooQGUS59z2PvVI\nrmfFhfqP9l22c8PwKAkXKvRFVpDv1mBQfP3HC+j7WM9kwBZza8jhjd9xs8Mw6hfs\nGPvIL8enAjxKGLtUh+Vqi5rDZhPMJlWWRLXAAPqV1afsnypPIs/h3LogLz6cMyZR\n65spJgCQ0QKBgGh96YcC9Cjol3siZh1D8LDviYZa0joWCn4YjpKK1Oa+pqZLgES8\nWM5fFiP7h4j0TfwGOsGMGh0qij74+H/FNM+RQCJtbRbZhVcWfn38+RBe5jjm1SE6\n90NlSL8ms/5pXsbo6TpGug/kXHGk8Ao/+vFxozA1M5The/vHBfit8fLZAoGBALUY\nAyuDa0svpXAXhHf5Xh1KHkYVKe9r+eOLAFjBLBLXIlhodqOMIzxY3nmFFIMlJ+29\nakkDrqmwaG+htFGSSHmkP/aPBl/SYWpzdackLO1A1w8FmB11uMGAjOT7pFVnQ3rE\naKCrrUMpXGEGxJxYPYKeBI+ig8+V8W3tM4vzYQ+hAoGAEPN6yB1cZuCl/U9jCSFT\nYyWDjBEI2fklTWvtwSs9A9ignfAUHXzswoweOgwRSQxwNTZlg1JiC3D2D9lm//JS\nal/564dVGt66TgL2l4wPkwRZUWre4LNDF525O2nwoGyZYq7s2BshlGHZS4/gvfNI\np7zHHH9T1uBjSLFoQenpUUc=\n-----END PRIVATE KEY-----\n",
+  "client_email": "admin-918@rising-solstice-465903-p8.iam.gserviceaccount.com",
+  "client_id": "113174686695942875198",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/admin-918%40rising-solstice-465903-p8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

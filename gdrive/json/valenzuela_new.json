@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv3-storage",
+  "private_key_id": "e07aa8a1d49c0a90827308e4eff128b656379539",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDBkgwvn0sXITaj\nI9zxkBeob0FzGbDKFZXRGH5at7CUQvFqO7hoSRf1fZE/EUzgv24U7dgcEmngK2yi\nkNKg8615OaleVQbx3hPW3MjJvg72k5jy62L40SFYZjIJH22ZO5YxbtNqYg15bN1h\nnDKWdhNzDdySMHv/L2vaRd493glpX0XDK0faa6hHIM/NYkq1gDB8lwHVCsVaBGbK\n1Og6ch5m2WT4U9PvO7P3o+PwkoXyNdm5HmNDu/GXWgcl9cmL+ZU64drbXi7E9iBz\n84tVfkHHf4pBQt7K5fDZfLHU5jhYNFlZcDw+1etiYgd/qPGBH4VGp78sXW7wBbNv\nbQ315Rq5AgMBAAECggEAAvI7oD/u7yewwrPpiX21dnlXCC70a2b/tEKIrc3M8LzC\nGulUybWPGUvzeX/EaUlQnh3uo6K+HMzcZu8IXa3HzqgLhWWK6QSFzcfngHaVmLgv\nZEcj5wCb3tITYeMqEmJ/SzpSGnTqmpYHGpS7imG6sw4bdNgrEvvASv60PsHR59om\nCjmiobI1gyuVPS/vKtxfe5OpxX7Ki78A9nGm+/rvY3vY5aAbl4KEnJLwqjxhU21p\nyC5WAIxiAT9jZuj7JCFIJNrMKmaN0S+DYc+uyvnJl9trjo3S9VJ3LP9VgmdjulIC\nDC1vsUZWqsOxHlFafA/qOaUDSu52z5EfXH/hGF4I5wKBgQD+EhZCdvjm8WYfp4yt\n68kz5Okek1ukSGS/DNwR2THOgE32PtiU23qF/rQgs2sZY2BL8SifQTYHcbBBg14m\n5/UZl7b3BCDPYvjrvgFBh9sD0u5ytOkf6RSwtS1qv2MPlO9/QWYZ4mrpTSbIpjG0\nAaYxzkaU+1EngtjthHCny0N5SwKBgQDDClkyNzfuRzRcBz/mPXMlJ54kqNaDWl5q\nKVjW/Mv1dIkGaB/0XUEVkV5QWLs72G3RIBYONX74vgHj155sVR636cJNp5OMXKSl\nrZbE0n5El0YsulHqN44jqgR3A9R7F0Iw62NZvc43DZGB1JjIXNpkIvwxQ3XTKOzj\nRaWhQlZdiwKBgQCaleCrUf4BbhFH40bqL1M9WuMoMlqI6284+xcPWQo/7bsBv51B\nfQTgcGeimefpC5j0u+eOdjvsbZTjV426uFld1/x/8SgRZtOzg+j5uTJd8kIY0tAh\nFUz8c1AN6iLYwTKzR9RanXOVPdcCMHR/ZJ19Ile5n+vx0WAxq+prfXYxXwKBgQCs\nIwkAEc4SRdPHWTqjSR7D7whbEIxq16o2hhF7hRe5pcV92w5AzMExeOBFh1qQgf7C\nMFBm7/4FKSVf4qBWunVnGi+7+6d0nRtPgjprsd9xSBXOSg8b6TZQ8bAJHl882BU6\nObWwsZ0754TBklHZnGG/OUVdcU2fNSKFn6WEAplY6wKBgFvfdJUw0s0adfbsSuTc\n7MnxsL2V6JB+L5ii0BjFP2BbpPg1CzDem5n6foUYIP4/Sg2nY/HsbQb0lr86b5il\n3sbhjN3IU7vzw0dx7C8sLlGNzbEuT6cC7OwKLwp4/n0HKNMtzqUw4hat2nhq36PS\nrjszJ0nthwK7zYvULghjDrrb\n-----END PRIVATE KEY-----\n",
+  "client_email": "valenzuela-new@cfsv3-storage.iam.gserviceaccount.com",
+  "client_id": "100465243902901375697",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/valenzuela-new%40cfsv3-storage.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "jovial-monument-317505",
+  "private_key_id": "24726cd11f1d461dc62dce18b9e19b37173d2279",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDbKecle+bnq55C\nNZgX1E9Ipmk0Ox+jG6F4xUGeJ5zP88oLoZMb0zj+i4iYSz+ECm4FNW/rO8hIZy+s\nK29BO+0I1mQ6KYKluZi5cPCwl3vk/nnw0TzZl7GEmIGdC8ZjdS+zw/NHhPDprzuD\nDlpLZ2OHpugKy1UieNxXUEr43SfzwSl2ft+c/Lx8sGPMwCaLDW8RZS1iPhn+TqkQ\nbT8Q9kaGq90XpMdGdS+MvzQZgVYN+X0ic8FfthXss65vGmiT3LCKqTwTS16/UU9H\nBICtqIJMYu4PSbuui3ycjS8+FSl7hGgn0AdEOM75TPtxi3T72x8pvd6mIdv5HkGg\nlkS3kj1PAgMBAAECggEABxjrSwkhKCgkSYvyGfYefywhxLbpcQnIXTXeHctgm6dk\ncqNP3/B41wgZFf18gr/SYkl3D2IckU5Yz+A0NnjvVdWY4f1Nes/GL13bSDdk+Wci\n9yEqMaMPn6CktJDuDXMnu/rrhPRm14UnjeNIGfWw1nLEREfja5NdvKzKphaGCwcL\nUCjpFhU4EF7YVBVrGNl4ZjwPobUop5ihp9/fIz3T+30ZRrVJnMbPdX8UjlDI6KUO\nV+cmQbd56Qs24DFIrfFO4zzaNJr114E7kT59qcqiscGU4hLOQSiQDtsDZ7gHo8Wt\nqzRm9AFKNpVQ6x81W4N2Iz/uKYO0xRnnCz9g3objQQKBgQD9Pl/lVGE7GdoyOEhn\nbh+E6rjpKmvNjxVMiYq+Akg5io55frr+9VdNU3+g48MC0SRMQm5b+1wQsiASP927\nSl3Ax1a/oSwtEnsYWSWB20jqPzucMd08BD5tO2van5zriRbcT3Giivl7+MjLtrPL\nNKL9LXNBLgwmhoDL8JINawlZLwKBgQDdjJHR/ybtOz5TpOcjo6LHAVhes85QhmOh\nDz6eHRQHmVsYbtQcvpcpJwy/JiRibKS+FpAsJyXqoRcZBPW59xzPnJf9xxmht5Aq\nKolyBZoJeByrC9IF12U9IAakQwanO87gDazRoucp2FNavTMJbLwDvoZajPfhf3sQ\noONFqhYV4QKBgCswfRhWeLKkqRLRiH+jR1ra0Shq5LHNCjvgZTocl4bAu6W62Fdt\nLjNw3x5oWbTcSE19MucbCkuKpW+XVtB/UVf0ZzYNXcReF4JCieQIqvnQSPFNi8aV\njrQAY1eIyzFcUvrFzcKD4yKiflRH14f7dSSqoLJoEQhs/gBKCg6hx5lfAoGALJJ4\nT9hWe4ncuzVE702flQv3PG5ORrMS3jdT8LmG6xR2WE8Ly5ColrXtgZNp5IdZCYk+\njjN+FFs+a2EtErHdkQM/LOZeiMOGdIVES7VGzTrmAZ+KLHSuQILt8yQs9X4526fE\nqhRtD2UfN/UyjGXc2Z/+Jb+Qq0RbfPfxYXWbpeECgYEAnBI2PAqtxRbIyteROA1x\nndZJ2GSmuegXtz4w+USVj3C6bQsIs1ELJNOFJZzvRIBuTRVaI2wKso2C18AUfCzY\n1uboN1+Zysr9z/ZYLWFiRel41B321/ZiSzrBrl6kzqxcRSwz7Ya02Yx5AdaiSelw\nM9YMq46FKXR+0eZ/Nursr5g=\n-----END PRIVATE KEY-----\n",
+  "client_email": "valenzuela-multi-cfsv2@jovial-monument-317505.iam.gserviceaccount.com",
+  "client_id": "117093109227638136437",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/valenzuela-multi-cfsv2%40jovial-monument-317505.iam.gserviceaccount.com"
+}

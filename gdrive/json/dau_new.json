@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv3-storage",
+  "private_key_id": "f0493faf982f647b4dd4a84b0e16f549eecdbd00",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC2F3GzODOAvQEb\n9UXoLweeXT7cTahPranjCwbnKsnWGtc88NXqcc47JSraPQQn2jHtaWCt1wjxOrfD\nHObov/Tjky/0ehQjfOkQgYiLql5DX1FvNbkV+dknGYcK+bNt2roNI6FUx8aH8Ask\n+cWwur35a6oCAdN+au7h8AIWk+iJJ4jVtk/8ePhpDgYPdOsemfOrcFz7QlStAejQ\nbFqKZhunudNqpnlAzUhz3YeOk6X8/iRRY8963ag3LYAxHSEEDd1KJKmrt9olFDZy\nX3KPqMSs49iYqOKR4ECOzkKTAy8EDN678mVa+85YSeqG0lrzah6IKvpu/29JCsyY\nIP5auyCLAgMBAAECggEAGHErLPBlUWmNZZBV0uXFMwe3MWEnL5LTFAvd4FfJAflW\nXPLC9BZUpXHGv8ai8SqDuyeC97K+m4rTMdiGUkW5/HY8YKemXmEc878/cefrgUWh\nK7ldX8rK0EnH67w6zosmoC7hL/0k9AhPpqX0WFWovHssNdrC5dw6to896IPwGcC/\nvM8f2voFnAqDqKlU0xIVXkIpkcbjxUYIoV6ghP9dtFDXCaQ2x+LY8RUnUnrNEa8y\nEthg0Md6/Ajr6KO3UNHD8O+1uIDSDfZGJsB0C8pga/AVvmYaaVhSWk/CTqXhYpJp\nbTK+A219fjVhYBFanoftyV/nBvhsKCx+qRlyo4XK6QKBgQDjt5SY/8GRkt8B2KQo\nHHkxpQagy1v3s/wa96/K47aLIYmoyuBwOzybnq/omGg0KgRDzsiTpcUX38FEsyzj\nwYOyOCCzpEKFnoj2yC8MkguWsVjnD3LQEu/g2CeOa7f70qsY5xoceHNmehXuQFIE\npiVGu2AEmSwq/GhjrLiTlEiENwKBgQDMtStFBn9z7iFKI2fPXU20t00xNAxD/933\nxOlSSdQQz1Twjc+gUGTpmOhZZGZqgXT7BRTTrQtqyVN/klHnKgFfSTNnxzAct2x8\nXk47jfiM0CN/0zCiyzhR5rj2BqMc1I5iZ72uLhBd+4Lj0VH1odldRtJXGAuwiX6P\n/BRaN7mETQKBgAuQRvt+AVZjHu/5EFz5FS5wMuX3bbQmb6bu7P5gkeR+z37CzqLk\nXy+H32bwVlpPx+epmIXm5RtRQX87mgv2x7lFIGP+82HVqx7dC4aX4/7DAsC5CBuI\n2qWQVHHnBnDDQe0Bz1GizDln+bUfjwqtZTcyTK3vGU8VgjeNjdHwtb4BAoGARLMA\nRHf7ygI+tczQB+1+KInjpAGdpCx4Z7BzxSP1wXZzQQ+2gEy6sRKZ13Y0UMYFZkC8\nTpWiYUITfZqzVero7vt3/voAEYMVK1/SzXXF1iv73egYSGn/Cq1toVN05jYHWssK\nAyx+XawMrzwOT2rzsbQU3xm4wpRCHzwv8F8HKXkCgYEAuvN1xUYsY+c0I3IBpX5s\nTEhwV+zH+A3nWALqMu0BYIzXkK03bPJjPo+JPXqTSahAMz4vADKaLPCL/LVzaOQf\n7J719j2ACrHoajIkjM4J9OqsURWpeIkK/DlyCZLT/+WxGOj7T+tiq/imdF+WeECP\n5942XrgVXh4BJd+/vzzBEXA=\n-----END PRIVATE KEY-----\n",
+  "client_email": "dau-new@cfsv3-storage.iam.gserviceaccount.com",
+  "client_id": "101340295109079595477",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/dau-new%40cfsv3-storage.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

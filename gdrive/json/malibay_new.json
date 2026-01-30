@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gothic-space-467703-v8",
+  "private_key_id": "56e9dddd4b311460634b6c050664793834822966",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCXWV32GwSnin/o\n5XzjEaQB7OKmuPma6/yQDkTXf0lSk476lLpqfb4I2+JUlMj65Mz+N+5H8FDUCThg\n7behHpoxZtFhwrQHkPLNyVzMj73J87Eu3/0aXPPgREl1jgLyyaCq7xKwhnanNb9/\nIy7vpOxhZCroIB1h0y5QA2NeRdhqRPMjd2Q0GG/J56Hikpa6MomMqrcRJzFn7Rgw\nYM0BPpVh5AgJGAXu2CbHlePIUlBvnldeeGwb+gJ2IMIOOUWVLVgbz5dGz+7mm9EK\nbQYtqsf7Jj6R9BP8gC1mofiBJnvo7IIEZJFTHH0Z8jRwU2YEfCJX7w2qIDhOVxKz\nHe9ERvG/AgMBAAECggEAAmDvLx0Bl7h/hiOFMPRoBXe5oDEsCxlGYOU4g8KGXnvf\nNWT9AQt03yLFjdrAxeCusBgk8JCAVLTIZA2YYznd5oTdKZIrziqjBkTx5m0j6Hai\nBECU88MeOhoYpXZT6Yjts4IKYyfZ2YrotZDR/gYziNxQKFHI5G6zPaKv/x1N522j\nyqdWvGyH019p2PGUIq0lCfobTC4b1FYTH/8qXWJl6a3L/SSlDW0FzzqXHkOYxnzT\nw7yh4FXHX25YxyOY/dlsBZHyxHcQE/FP8/38406ZLiA/ujwdV5UHF8klquiitdXH\ncUs4xKA6Io16V9ceLrbQ9zTQQTf6IDtipCiglSs3EQKBgQDPC+/8NrgamBJKN3Mu\ndPN85cEHDhIu/bQ0tZHhiycwJArTAKali2DvScjU7lr4h58vu5bn293Gehav4QUV\n50C5i4/Zn6HWpNiLYd6Zl8ePafQdBn+AinoDMoZn81WCGUD+wC6Lee1Nn8N0TCBv\ntDHQNzNZRp5dmA+Ls91nwmbIPQKBgQC7Ii8Tizp9+tiE0IwAUNuz5ERWdw0NvMM2\neb3tz2CkWkEuVlP/76ArAG+E8iVQbc/ebJmI+xnSTSJgWNqtlHhVPrvtxIznStym\nRCjMstipOdmvl2y6SyjLDsQ2kTh29dL2UvVi13IaZ+L4e1LFJMuko4Wn9BogQJdX\nY9h0K+4FqwKBgAce8/wKrb5MaKSgz5dTcmRjSoZBl6KCG0aM0B2fuZNQSgcDyLd8\n2bKhKQUZxYsyrujnXMNQron6/PjDlncwYut+v03OzbQiK0hv70X9EGIAVOMCrDPx\nj0y42iKNHe3BjJi2Z2NoqB65VfGUBLGS0vvESkHRyfSSHEbDwuOkrgBJAoGAMKZs\ncrpJlKL4U18cZqCe3Z/EnG4K+L1QSwNPe1nkmBXWyEMtR2Z2z3cnhvqk9Mn3tq2p\nJNGTHvdqrn2rLGFi/1Z16RSmRSNTRe6GZOFCLoyZqWrGm5AapN/L5xvOAC9cjyl2\nHiJAydikS1FUbWhpgP36K3XsrOHd9pxAk8Mv+E0CgYAHPmc64MFVZ4j9IR6TTiWV\n4CT3usfog2E62pOgHZtyerndp8vf69vLG5WxpsmY/tQSyZkdibqXZNWnDX+TNoi7\nB9F8AEn7BCQKWSFSjjvsg48KawTm5EGLVOxWGKNS4kbhDuz0VsrarYc52E1W7hXP\nLS0OEul5zkWNOrklZ0ATpg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "malibay-new@gothic-space-467703-v8.iam.gserviceaccount.com",
+  "client_id": "105877467981563880897",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/malibay-new%40gothic-space-467703-v8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-line",
+  "private_key_id": "8f23d93d354c6ef5e503e160d5c81ef2a1eaafcd",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCFvitZsA8qm0fv\nDodQSyzsTkPubdVC7LRNSb2CDmqScm7pqvysm4UDg78eufrYkNuZlWT6MnL7ENss\n4i+sJ0mpDSmyPatLxqD8GvEyKe5J01R2B0MT4EBDFdQXI7XDv71yb17AmjMVwOps\n0FyipQ7IvEIYVY8UYl1tMTZYwHrCPYjCuABRpxfo+/stjbkIvZxUkFvm5UN3HfeU\nEhMS+Twb61AuL4ZY/2EJmXMD6rplqU1R3nJ+7lZ2NTXOs0Ly2+G36IAvIzqf2Jvr\nRF6PzvfZa2V4c6POZfVnv8c4hxCoBxkR7nyxPsbQVsKwovG+YujOqLLt1U9ypsJk\nwPmedAphAgMBAAECggEAC5BSSjptTUdI1HQiogAl/baUrBBmEJfLzSTzlEOv1kK7\nsUt99mSp/xBMnZkCBeicfC6NIQ7snyWpdbuG2LE67rl7IfSwE2i0saeYtDgo6Mwz\ncNMW6yiIFeTUxj1psWeqNzNG84tBoH9iJY9sewmfeh7A7j6zlNUec9r98nWOB65P\nXEp+ur6wNsju7F7lUg6iaWijvcSM13bTo9/PBYUBfLU9LGOiN0yN7tOa2eGh6RqX\nxHwK25wJe4UHGyRu6dun8D00iLN/X4oiiqCg9gWF/vofIHqpClQazzg//BvDRlu5\nNP9kpLHjPBdwzw1IFXwZjeaIycXprLJdZcl1PPOYuQKBgQC8we4Cg7sDkMtCMhSv\nG06nnciEi3a11HdqV9g08LU8e/AK1m1I3snsHN8FgzOQME2L8cXft89AgyAzFI1R\nto6cSyuj/crHBmvoPP4lVuH5YGIcJyKJnpY9SZRNK9Vx3YhQooc58b+A6UZjNuE8\nMEKAUypFaOVhG26z5QctJ55thQKBgQC1YxRxigBGmyMdWoj6V9/VhErIRZ7SH87e\nQKfhXy/H+pNMraxNM8l4qEJzN+mGYg/Lck+sv4lLajcozelmzDCjPb8Pvq7OOWvi\nkD737wP9HhDCNXlsL1pi4BH8u5anhwW0GF0icSKGtgnCR6C5KEmbyCJNP5pSSqhj\nEJ4UuuzCLQKBgQCGPSUXhLergX4MRbGQFsuJSR0hpk12YvPKHU8V11oM+dds3bI6\n8LaJxL6XHQe+s5tyuy8OO5qZNqffq+4U/s/NN2iB6Cwd/uMe9sGHrJJo17LucqaN\nWMtgKsPdXh8eK36WWf/xpYucEkqMpKrqMygYOw0E7+SxeuDv7yF7a4GwQQKBgD52\n3W5wMMIf4MrWB7/2jQ2xnjMzzorcC1h8eZPiPMkoYJuSX3jCscoMX73f7lqp4HiW\naBu8ZiKDdHVn283b2ZANzoM0jmxUV/PQ6u5k8EG1nd3TnnoEIKNWOLuJOkt88xjf\nHwuiXFp5zAiMtCuvVRIBrNZfZdya+zwKV/YZnTkNAoGBAKaAm5SKxQiqrVPQ3EvW\nfT3vQ7GtKC1uFCe/VWMBirJUCss1+ZUPWoqQzPvhi3eV1wFDBFh4OU2QZO9lZlJA\n2GoOIBHVoiWW/KG2gdVP8FYFlI5cJFeXxEEIuwm4A/Je1va4zk2C3VV+6pE13FFv\nU6u9uCP71aFJNqeYvR+hvfTT\n-----END PRIVATE KEY-----\n",
+  "client_email": "commonwealth-2-cfs-multi@cfsv2-multi-line.iam.gserviceaccount.com",
+  "client_id": "117136727971576052262",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/commonwealth-2-cfs-multi%40cfsv2-multi-line.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

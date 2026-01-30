@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-line",
+  "private_key_id": "3f020d1593ed5499861c00a8a1a45d79161c7429",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCf0dREAFV/ctCa\n7uCASlJe3NFUldI3WScfTEK8OWjTEJsdkDHCo8HYAE8Xn/u/D7ilNYwzQ7Y0PqP7\nGO2gKJIRsd2/c69PY/WDiXs323txm8iGo8o3gBKZBZYiEw9l9bR69Z7IumJzZSvL\nnsjU6xqv4Kf0Swhvx3j2FmoCc6/Bb7S/tncUSmDTSK6dDmGQVRs6NRnGg5vnKmRs\njTIU4OPfL041E85rH+f/7bbFY/YLsUs7g/xpvkXNahScjWD1J+Jc7rmwWSVG+X4x\nBwERTzPqrZ4QmNSR668BDzmlYjRNf6h+Z4Rtxgq9ENnRJ5nH2BGImqgLtym7yPlL\nf8tcVm0XAgMBAAECggEACyn7K+ziDA8XJ1t8bznB20KNlN0KXDdsFjGbj85q1iOY\n0k3aTABocBBFdh8E1OniOhgtfP9D4Q5nIgkxwDhVS8si9Fa+bktLQS7/Xn2EeAEr\n1svmOk5F/k53mFXAg5zQSK6Tsu3iJrFwh77FxKnPqW2GDfiX1EcY2gfiy90M7/Qj\nX2ZAB/i9Q2yjQrcw+qQcfWGOQY346cP7BnTTFqCIbEg1W1gkEatxcQpqokGQnYH+\ndX4/Vp++2Y1cOn7Kyrwug6UmIeyQh+Zqoq9ezaSMrhi/9G0bhhSoiQHcL7SuyNY6\nr/ELjdijXcxj5jMBUoawWHa0usnqMrTUzYSD/ItCIQKBgQDUP9r/4cqRPqOQxNjW\nvmoOvR2fPaUNgkFfTeCOFva/UNfLbFnW270DRLdHKUUNF6h11tV8c6v9VBOHG4eS\n94VJPnyOXwyyNSafkAf8kUlccovch3PcVIqtUaESMdXwWY+hgDVFbmUFBlmZuP4C\nsU9UqUJhQAzreNJ6nbNyPwyrTwKBgQDAw1FDoIGH/o/wzzya7yi4hphzF1b7Hdek\nBNkQ9DSuS9/AUhfVPG3KpUzScCgk1s92Py0OLAd20I+aX6MzynhdaA4V5XJWaa0m\nXjpSK/S2VCbJL9ZZeTPmo42gQxKrNRVL4FmkRimYFj15b1izhXpfpVpyVEvoVZUc\nPalewksPuQKBgG9Qige3IGjqZBgx1NNTDAZs0pNIXj7meGiGTGXYz1HpETPjwH45\nwjhrmn+culUyeixLHq3lcGcs6AzsuD6wx9txBRwZ52uzCm2WuUmR3Nq6THW9KFt+\njzh03jfPoTcrkXOO7OFcE2j+OpGvfrBk04lAN8sPL3dzZ1fdS1Z4kKlrAoGBAKT3\nwxlkSNaxJlDJmq1h1fCtx9RfeiIo9P6642YeCOPNrWzzFNB6CeAuvWMvdzun1x70\njEOfrLejX/KWvJ47Pe16euuEVOjdQcEfTTw7wA82T4dIeGJUVvWgrTkljdmV8Wbh\nVvY+0aQGDJBbmYbxybwHUDOeLuRkMdtcbhHZp9GJAoGBAIw7ZnnDnkC7heHD9FF/\n/nSyRoW+BqQdry/sR4dVSHiDPmwMneVazHZX7RD2a2c4IVAicTjJZN8FwDYGzWVe\n/zrU5KHaSrVU4LbczGt5kGBAYv6HOF6V50qvbS0Fmtq+jhCNHNGeS9BfYaIhTd2t\nc9D2TTXGC+Jvu2QO4QYgZwYv\n-----END PRIVATE KEY-----\n",
+  "client_email": "novaliches-2-cfs-multi@cfsv2-multi-line.iam.gserviceaccount.com",
+  "client_id": "117972079854225184982",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/novaliches-2-cfs-multi%40cfsv2-multi-line.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

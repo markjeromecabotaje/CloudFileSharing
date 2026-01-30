@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv3-storage",
+  "private_key_id": "358f045050ea3dbaf71e9baddd87c3951309bb24",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDccBouU7D4sM/1\nmNQ829Zjn482eYjuM1MoWpAbwgd1oH92buj18ByrXDGl8/zLUYKpkwW0hU7QX/v5\nN50hu7Quj1xKIX8PapYQH1ZdyXt4tuGvL4qi5NAL1+NjL7MvIytewx5Cc1JQF3Un\n1M1GGGAKxrxF6txFPk7H0wPL7B2luuiZ2J4NLdj8I/iRmUjKEhcWTgfjldFFxYTj\nBtglD7JUMlQM0YX/Vxik7JZ6d7EcmGyff8kFemnnWliuqAuKlKsT7/wFX4eokJNa\nLnBSk0npEAETKDDswpdx4kxmN/pxwaAB/USzH2XWjjjjuCwO6a7wG9MZg8LawSAK\nsNuXjXEzAgMBAAECggEAXpqFwegNBU3skfx66Xt3cN3jen+CMqg4QhNL0X3d8a9l\nxJAozpOz2h8A97XUgfWDW/9K7YRgpLDs1LH3b6i81VaVRwNFInqd2GF6kVmM8eua\nw7Jljy8f0lVeswyfm9U+IbcfX2lapCDNGMENL836OeW8m00GJ3lsGfoHoRa+Soc2\nXr2MUth9Mgaujn5tK134GNsp1ILyXgdvui30qJfeUBOrPmpvfvZaIGhr5CMLK+bA\nKwrHMqiztSbXG5zxZ91AFax8szxJIUIDKXCXayzRZ1TrASPFoV2OU0H7k+9mqrjd\nRkTPOjKjP793w1S16ibLNq2Q/j0LLY9K9cIQoA6QsQKBgQD7SBSfZ337MtTx+obz\nF+7JmVEG5JIiWAf7nXLaASupqQS00VGU0ZslzgsIRZarPEEyU0wAn+tgJzavlWR0\n4tgxuhZKWRDiZ+QmWxPKay4QqZkmm2eJz2gKNeCew0PeO1rTpMqNiqB+qgv0QkXI\n/QUVE37lNI0m7Kk9zMl6t+5uXwKBgQDgk8FPH2PiIeO1hJX4L1CnOba7IggLUoAL\nxz8jIBTUepeqUVjlULR+SrBLFYYHSaHYLluOUELevH5ZeJ1zjQsiEtUHzDpKVC13\n+nbg/tuiUaD0qZsOEKL8x6UkCOdz/XbfTcwDpDEWOie6EwQY2FzOdRS2l9C2z8Lw\nqvi9yNsFrQKBgQD4IzTiOKOqhIbOMZRDx/VwtOrTwLEiIwY3DUMWTqOcVaClIjLK\nn7XyviYc1AM2Mzk6hhD+aO1ZNUAGYaMi3cOaT2Wlo5BN00P0MGo5sF976s6m1j2H\nU/4sXwniHXcOpFRLvWacITHeAvPtD+iz0k/LgUYE90EQGBIESg8IFUvpRwKBgBaT\nQ89sXGIS/gz1Mw4r03O7/X56QUzCElUcxmAFjZJ+cFiSrNkAb+RyJZ6mnz6ETFyq\n7FE2CELTt+/OjCVdfE0Ej52lDgcCxz9UUjbz56g9hGyT0B5t1bSLbTJeIsYqKJTy\nARwsmTKezfeKidLljQ7D/j0MrdJyuCnxRefuFPZRAoGAArwVOa9pMcCs4bR7HBKJ\nS1MZ4/ZtsT9qLGuh3fE5fG3MlSftbf8kXire45azFmAPQa/MtHxUiXc/CZp8cIoT\niA37WslIfcemz9uCjQ5ja3RTFToI0vB22kkivKKcsHh+YypBAhRQ7fHkY9c5w12R\nMrLOms3/FgBdTTVav/pF8rI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "norzagaray-new@cfsv3-storage.iam.gserviceaccount.com",
+  "client_id": "110517487034635258338",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/norzagaray-new%40cfsv3-storage.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

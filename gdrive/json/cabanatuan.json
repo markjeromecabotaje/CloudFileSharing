@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "cfsv2-multi-line",
+  "private_key_id": "8fcedfc88b170db3e57c96ff6be02496f002c629",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC0uxCMwBB0Tr3z\nCJlrrFcofJoqA65i+8LO7ihc7RPD1b5b96dujNQVLUAqbrmA7ovBNn8IBMfdnG8O\nvPhH6pXCMRyF2doyBrnOL92T8WSHA/+IyWGw1/jvySE7Lfm+BtUR6HZSdCcvfsQq\nmb08hCxysK6FOXyi/A795YpkTz3RI/cgbfD31Ps0Vte2kNgaNEmzHDk/n2K/8lmc\nKvlr057bnuwyZxemfQlnsmGdHctetQ1hoPn1hPGAiP5lf4uOPYJ9KfubTabQluos\nrF/lYFPop0H0ee68obPipboUwHSiON3w7MY0OQkOiGVXE7bY2RlXgQPU/5HAlgdM\nVuBZbOaTAgMBAAECggEAGqACXfyU5VA3tebwPzIPpwnFkRH4w2FRP432CUvt4P22\nAl4iNEGapEIF1W/OyU/wlnbHpm/vMoEvb+2RQCWu3qxrMMw5flbfpvYF6nEh/QKu\n8cEFMM8oanQ9fovqjRRRmHFK2SEpKAXrXVadJR4DCaRoxCdbara/zfyzyMz5ujvB\nQNq80Ph4Ud8pa8HW1k6Trvip2Kym2DonIlmT0DFD6G6CHBcVyDc0Qa2blQGzMkEt\nrWJfNPPZXhhROVz4xt7Ds/t6R8MzCl8QvrlzYpMHkLgqgvAGXgJb+wJMR7MrP4mp\nPTM2hybBIG6gADvCE/ve4aNf0eLSG5MAwsyAjCwNNQKBgQDvv8oLIgL5iiBoNEZm\nbkAsKBo4mAsKm0j+MbBOyD9S8wXXjEBDqmmkUBgo2xS0aoRo/+etuCiytazLc9B2\nVgN/dtgYej/aaFQXenz1zVkx8BIpo0kwnaFvyIqm0S06wzwjBcBUEz1ccxIUNiaA\nbWpfcS2KkkwG9l23q1WpaAcMhwKBgQDA+yqu8Xa0+Cr5Js5wToQnuBnbmpiNBs9V\nwT6eV47d+KV1LxR1+K6jRyXW6w5P7EqzFS+0GZuFEEtPt5abCq1CHZLGuHTR2Y/p\ntl+0XwQKO7nesUIsOYF+HKcV6mEXccO92i267PCDR0LHC6ixg7nrBflanqcCa6ep\nYj6+KnuElQKBgFJRQagM54SSnono2Ps2g6YlpssjuTbNFoTgvq5uJv/uHWVi7HXP\nPzKBpanxfuxrXkdHBl8pSiACLPA2Na9L3SuYvJ26682r4KOnFNy4wxVYXoQZYnnk\nxZdB/glE7QiuHCnSQbUcXgcuI1j5NsMFzm4yx/Y6QQxq7savd1wRMcplAoGAUKrt\nHbHbwCwYsotxMerwPTYswOpvqEvXcW5VAZVyKAFfEIv8jo/EWIZOH/ejxO7uDsvl\nY/BsXQQBpzID541f/UolZ6IFWw8JpFVSzjAFnU14Fcmc8qWbJp9NjNCrg0RP4VWJ\nViDjLM0l8dRC0OlSVxbpM+Mrxsw/ioOB3LYfab0CgYEA0wvYRCU3g1F8f295+qL2\n8P/K9XH86Zd5/LC3VnXWZtE5+nGOru+PMDGuSGDL2PbkErmGfsCzAlwytNAbdeQr\njh7H5kqkDvw/oFRlkZhMOwkmvrkUmybCMcdY/V9k3m0MBJgcBsULWCbYzXvWUxmp\nC0W6+CP666GgniYbYf1/NU0=\n-----END PRIVATE KEY-----\n",
+  "client_email": "cabanatuan-multi-cfsv2@cfsv2-multi-line.iam.gserviceaccount.com",
+  "client_id": "114536565333849677410",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/cabanatuan-multi-cfsv2%40cfsv2-multi-line.iam.gserviceaccount.com"
+}
